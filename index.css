@@ -1,3 +1,18 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
 section {
     padding: 64px 0;
 }
@@ -42,6 +57,50 @@ button {
     background: #5A3B27;
 }
 
+.inner {
+    width: 100%;
+    padding: 0 20px;
+}
+
+.sec-label {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .22em;
+    line-height: 1;
+}
+
+.sec-title {
+    font-family: "Gowun Batang", "Nanum Myeongjo", serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+}
+
+.sticker {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 150px;
+    height: 92px;
+    border-radius: 50%;
+    background: #D2553A;
+    color: #FFF8EE;
+    font-family: "Instrument Serif", "Gowun Batang", serif;
+    font-size: 24px;
+    font-style: italic;
+    line-height: 1.05;
+    text-align: center;
+    transform: rotate(-12deg);
+    outline: 1px dashed rgba(255, 248, 238, .8);
+    outline-offset: -6px;
+}
+
 .header {
     position: sticky;
     top: 0;
@@ -54,9 +113,7 @@ button {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    width: 100%;
     height: 100%;
-    padding: 0 20px;
 }
 
 .logo {
@@ -161,13 +218,123 @@ button {
     font-size: 15px;
 }
 
+.about-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+.about-img {
+    position: relative;
+}
+
+.about-img img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.about-sticker {
+    right: -8px;
+    bottom: -36px;
+}
+
+.about-txt .sec-title {
+    margin-bottom: 28px;
+    white-space: nowrap;
+}
+
+.about-txt p {
+    color: #75685D;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.about-txt p + p {
+    margin-top: 18px;
+}
+
+.about-txt p span {
+    display: inline-block;
+}
+
+.about-txt p .line {
+    display: inline;
+}
+
+.field-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px 0;
+    margin-top: 64px;
+    padding: 36px 0;
+    border-top: 1px dashed #2A211B;
+    border-bottom: 1px dashed #2A211B;
+    font-family: "Gowun Batang", "Nanum Myeongjo", serif;
+    font-size: 15px;
+    text-align: center;
+}
+
+.field-circle {
+    display: grid;
+    place-items: center;
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    transition: transform .3s;
+}
+
+.field-list li:hover .field-circle {
+    transform: translateY(-4px) rotate(-6deg);
+}
+
+.field-icon {
+    width: 38px;
+    height: 38px;
+}
+
+.cate-leather {
+    background: #8A4B2A;
+}
+
+.cate-fabric {
+    background: #F2C9BF;
+}
+
+.cate-rattan {
+    background: #EDDC9E;
+}
+
+.cate-calli {
+    background: #26473D;
+}
+
+.cate-macrame {
+    background: #C4D7E8;
+}
+
+.cate-water {
+    background: #B3C99A;
+}
+
+.cate-leather .field-icon,
+.cate-calli .field-icon {
+    filter: brightness(0) invert(1);
+}
+
 @media (min-width: 768px) {
     section {
         padding: 80px 0;
     }
 
-    .header .inner {
+    .inner {
         padding: 0 40px;
+    }
+
+    .sec-title {
+        font-size: 38px;
     }
 
     .btn-theme {
@@ -225,5 +392,49 @@ button {
 
     .hero-title {
         font-size: 42px;
+    }
+
+    .sec-title {
+        font-size: 46px;
+    }
+
+    .about-wrap {
+        flex-direction: row;
+        justify-content: center;
+        gap: 80px;
+    }
+
+    .about-img {
+        flex: 0 0 45%;
+    }
+
+    .about-img img {
+        height: 100%;
+    }
+
+    .about-txt {
+        flex: 0 0 420px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .about-txt p {
+        font-size: 16px;
+    }
+
+    .about-txt p .line {
+        display: block;
+    }
+
+    .about-sticker {
+        right: -40px;
+    }
+
+    .field-list {
+        grid-template-columns: repeat(6, 1fr);
+        max-width: 1140px;
+        margin-left: auto;
+        margin-right: auto;
     }
 }
