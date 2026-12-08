@@ -57,6 +57,18 @@ button {
     background: #5A3B27;
 }
 
+.link {
+    border-bottom: 1px solid currentColor;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    transition: opacity .2s;
+}
+
+.link:hover {
+    opacity: .6;
+}
+
 .inner {
     width: 100%;
     padding: 0 20px;
@@ -218,6 +230,94 @@ button {
     font-size: 15px;
 }
 
+.marquee {
+    margin-top: 64px;
+    overflow: hidden;
+}
+
+.track {
+    display: flex;
+    width: max-content;
+    animation: marquee 60s linear infinite;
+}
+
+.marquee:hover .track {
+    animation-play-state: paused;
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.tile {
+    position: relative;
+    flex-shrink: 0;
+    width: 260px;
+    margin-right: 16px;
+    padding-top: 44px;
+    text-align: left;
+}
+
+.tile-box {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 170px;
+    padding: 18px 20px;
+    border-radius: 4px;
+    transition: transform .4s;
+}
+
+.tile-icon {
+    width: 40px;
+    height: 40px;
+}
+
+.tile-box em {
+    position: absolute;
+    right: 18px;
+    bottom: 18px;
+    font-family: "Instrument Serif", "Gowun Batang", serif;
+    font-size: 17px;
+    opacity: .75;
+}
+
+.tile-cap {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 44px;
+    opacity: 0;
+    transition: opacity .3s;
+}
+
+.tile-cap span {
+    font-family: "Gowun Batang", "Nanum Myeongjo", serif;
+    font-size: 17px;
+}
+
+.tile-cap .link {
+    font-size: 13px;
+}
+
+.tile:hover .tile-box {
+    transform: translateY(-44px);
+}
+
+.tile:hover .tile-cap {
+    opacity: 1;
+}
+
 .about-wrap {
     display: flex;
     flex-direction: column;
@@ -297,6 +397,7 @@ button {
 
 .cate-leather {
     background: #8A4B2A;
+    color: #FBF3E6;
 }
 
 .cate-fabric {
@@ -309,6 +410,7 @@ button {
 
 .cate-calli {
     background: #26473D;
+    color: #FBF3E6;
 }
 
 .cate-macrame {
@@ -320,7 +422,9 @@ button {
 }
 
 .cate-leather .field-icon,
-.cate-calli .field-icon {
+.cate-calli .field-icon,
+.cate-leather .tile-icon,
+.cate-calli .tile-icon {
     filter: brightness(0) invert(1);
 }
 
@@ -335,6 +439,22 @@ button {
 
     .sec-title {
         font-size: 38px;
+    }
+
+    .tile {
+        width: 340px;
+        margin-right: 24px;
+    }
+
+    .tile-box {
+        height: 220px;
+        padding: 24px 26px;
+    }
+
+    .tile-box em {
+        right: 24px;
+        bottom: 24px;
+        font-size: 20px;
     }
 
     .btn-theme {
@@ -396,6 +516,15 @@ button {
 
     .sec-title {
         font-size: 46px;
+    }
+
+    .tile {
+        width: 440px;
+        margin-right: 32px;
+    }
+
+    .tile-box {
+        height: 270px;
     }
 
     .about-wrap {
