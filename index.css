@@ -129,6 +129,8 @@ button {
     z-index: 100;
     height: 64px;
     margin-bottom: -64px;
+    border-bottom: 1px solid #E3D9CA;
+    background: #fff;
 }
 
 .header .inner {
