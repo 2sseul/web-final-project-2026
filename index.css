@@ -795,6 +795,23 @@ button {
     border-top: 1px solid #E3D9CA;
 }
 
+.profile img {
+    width: 200px;
+    margin-bottom: 16px;
+    border-radius: 4px;
+}
+
+.profile-name {
+    font-family: "Gowun Batang", "Nanum Myeongjo", serif;
+    font-size: 24px;
+}
+
+.profile-job {
+    margin: 4px 0 32px;
+    color: #75685D;
+    font-size: 15px;
+}
+
 .profile h3 {
     font-family: "Gowun Batang", "Nanum Myeongjo", serif;
     font-size: 20px;
@@ -807,6 +824,26 @@ button {
     color: #75685D;
     font-size: 16px;
     line-height: 1.8;
+    word-break: keep-all;
+}
+
+.profile span {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.license li {
+    display: flex;
+    margin-bottom: 4px;
+    line-height: 1.6;
+}
+
+.license span {
+    flex: 0 0 64px;
+    margin-bottom: 0;
+    line-height: inherit;
 }
 
 @media (min-width: 768px) {
@@ -1029,7 +1066,7 @@ button {
     }
 
     .profile {
-        flex: 0 0 200px;
+        flex: 0 0 250px;
         align-self: flex-start;
     }
 
