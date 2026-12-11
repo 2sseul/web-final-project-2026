@@ -732,9 +732,25 @@ button {
 
 .scene-txt {
     position: absolute;
-    left: 14px;
-    right: 14px;
-    bottom: 12px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 48px 14px 12px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, .65));
+    color: #fff;
+    word-break: keep-all;
+}
+
+.scene-txt strong {
+    display: block;
+    font-family: "Gowun Batang", "Nanum Myeongjo", serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.scene-txt span {
+    font-size: 12px;
+    opacity: .85;
 }
 
 @media (min-width: 768px) {
@@ -936,8 +952,15 @@ button {
     }
 
     .scene-txt {
-        left: 20px;
-        bottom: 18px;
+        padding: 64px 20px 18px;
+    }
+
+    .scene-txt strong {
+        font-size: 18px;
+    }
+
+    .scene-txt span {
+        font-size: 13px;
     }
 
     .class-info {
