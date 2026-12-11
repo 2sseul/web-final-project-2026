@@ -598,6 +598,29 @@ button {
     padding: 12px 12px 16px;
 }
 
+.class-cate {
+    color: #75685D;
+    font-size: 12px;
+}
+
+.class-info h3 {
+    margin: 6px 0 4px;
+    font-family: "Gowun Batang", "Nanum Myeongjo", serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+.class-meta {
+    color: #75685D;
+    font-size: 13px;
+}
+
+.class-link {
+    margin-top: 14px;
+    font-size: 13px;
+}
+
 @media (min-width: 768px) {
     section {
         padding: 80px 0;
@@ -760,6 +783,19 @@ button {
     .class-list {
         grid-template-columns: repeat(4, 1fr);
         gap: 24px;
+    }
+
+    .class-info {
+        padding: 18px 20px 22px;
+    }
+
+    .class-info h3 {
+        font-size: 20px;
+    }
+
+    .class-meta,
+    .class-link {
+        font-size: 14px;
     }
 
     .gallery-swiper .swiper-slide {
