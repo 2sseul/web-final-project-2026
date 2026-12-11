@@ -567,7 +567,7 @@ button {
 }
 
 .class .inner {
-    max-width: 1280px;
+    max-width: 1440px;
     margin: 0 auto;
 }
 
@@ -846,6 +846,34 @@ button {
     line-height: inherit;
 }
 
+.footer {
+    padding: 40px 0;
+    background: #2B211C;
+    color: #CFC3B6;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer .logo {
+    display: inline-block;
+    margin-bottom: 16px;
+}
+
+.footer .logo img {
+    height: 22px;
+    filter: brightness(0) invert(1);
+}
+
+.footer-info p {
+    margin-bottom: 4px;
+}
+
+.copyright {
+    margin-top: 20px;
+    color: #8C7D70;
+    font-size: 12px;
+}
+
 @media (min-width: 768px) {
     section {
         padding: 80px 0;
@@ -857,6 +885,16 @@ button {
 
     .sec-title {
         font-size: 38px;
+    }
+
+    .footer .inner {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0 60px;
+    }
+
+    .copyright {
+        width: 100%;
     }
 
     .tile {
@@ -1102,12 +1140,16 @@ button {
     }
 
     .class-info h3 {
-        font-size: 20px;
+        font-size: 22px;
+    }
+
+    .class-cate {
+        font-size: 14px;
     }
 
     .class-meta,
     .class-link {
-        font-size: 14px;
+        font-size: 15px;
     }
 
     .gallery-swiper .swiper-slide {
