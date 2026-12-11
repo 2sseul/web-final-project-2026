@@ -554,8 +554,27 @@ button {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 16px;
+    gap: 8px;
     margin-bottom: 36px;
+}
+
+.class-tab button {
+    height: 36px;
+    padding: 0 16px;
+    border: 1px solid #E3D9CA;
+    border-radius: 999px;
+    font-size: 14px;
+    transition: background .2s, color .2s, border-color .2s;
+}
+
+.class-tab button:hover {
+    border-color: #2A211B;
+}
+
+.class-tab button.active {
+    background: #2A211B;
+    border-color: #2A211B;
+    color: #FBF7EF;
 }
 
 .class-list {
