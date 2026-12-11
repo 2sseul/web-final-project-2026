@@ -154,6 +154,7 @@ button {
 
 .gnb a {
     position: relative;
+    color: #2A211B;
     font-size: 15px;
 }
 
@@ -238,6 +239,14 @@ button {
     line-height: 1.8;
     color: #75685D;
     font-size: 15px;
+}
+
+.hero-btns {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 36px;
 }
 
 .marquee {
