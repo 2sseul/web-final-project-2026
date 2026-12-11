@@ -670,49 +670,35 @@ button {
 }
 
 .ticket-top {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 6px 10px;
+    display: inline-flex;
+    gap: 6px;
+    margin-bottom: 14px;
+    padding: 5px 14px;
+    border: 1px solid #D2553A;
+    border-radius: 999px;
+    color: #D2553A;
+    font-size: 15px;
+    font-weight: 700;
 }
 
 .ticket-info {
     display: grid;
     grid-template-columns: auto 1fr;
     gap: 6px 14px;
-    font-size: 13px;
+    font-size: 14px;
 }
 
 .ticket-info dt {
     color: #75685D;
 }
 
-.ticket-info strong {
-    margin-left: 4px;
-    color: #D2553A;
-}
-
-.status {
-    color: #26473D;
-    font-size: 12px;
-    font-weight: 600;
-}
-
-.ticket-project {
-    color: #75685D;
-    font-size: 13px;
-}
-
 .ticket-body h3 {
-    margin: 12px 0 14px;
+    margin-bottom: 14px;
     font-family: "Gowun Batang", "Nanum Myeongjo", serif;
-    font-size: 22px;
+    font-size: 20px;
     font-weight: 400;
     line-height: 1.4;
-}
-
-.part {
-    font-size: 13px;
+    word-break: keep-all;
 }
 
 .ticket-more {
@@ -942,11 +928,24 @@ button {
     }
 
     .ticket-poster {
-        flex-basis: 198px;
+        flex-basis: 212px;
     }
 
     .ticket-body {
         align-self: center;
+    }
+
+    .ticket-info,
+    .ticket-more {
+        font-size: 16px;
+    }
+
+    .ticket-top {
+        font-size: 17px;
+    }
+
+    .ticket-body h3 {
+        font-size: 24px;
     }
 }
 
