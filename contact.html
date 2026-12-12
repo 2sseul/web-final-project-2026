@@ -43,12 +43,11 @@
             </div>
 
             <div class="contact-tab">
-                <button type="button" class="active">프로그램 수강 신청</button>
-                <button type="button">단체·출강 문의</button>
+                <button type="button" class="tab-apply active">프로그램 수강 신청</button>
+                <button type="button" class="tab-group">단체·출강 문의</button>
             </div>
 
-            <section id="apply">
-                <h3>프로그램 수강 신청</h3>
+            <section class="tab-panel active" id="apply">
                 <form class="form">
                     <div class="field">
                         <label>신청 프로그램 <em>*</em></label>
@@ -98,8 +97,7 @@
                 </form>
             </section>
 
-            <section id="group">
-                <h3>단체·출강 문의</h3>
+            <section class="tab-panel" id="group">
                 <form class="form">
                     <div class="field">
                         <p>문의 유형 <em>*</em></p>
@@ -166,5 +164,6 @@
     </footer>
 
     <script src="js/common.js"></script>
+    <script src="js/contact.js"></script>
 </body>
 </html>

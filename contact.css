@@ -18,12 +18,12 @@ main {
     height: 48px;
 }
 
-.contact section + section {
-    margin-top: 80px;
+.tab-panel {
+    display: none;
 }
 
-.contact h3 {
-    margin-bottom: 24px;
+.tab-panel.active {
+    display: block;
 }
 
 .form {
@@ -91,12 +91,6 @@ main {
 .contact-tab button.active {
     border-color: #2A211B;
     color: #2A211B;
-}
-
-.contact h3 {
-    font-family: "Gowun Batang", "Nanum Myeongjo", serif;
-    font-size: 22px;
-    font-weight: 400;
 }
 
 .field > label:first-child,
