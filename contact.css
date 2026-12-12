@@ -1,0 +1,9 @@
+main {
+    padding: 120px 0 80px;
+}
+
+@media (min-width: 1024px) {
+    main {
+        padding: 156px 0 100px;
+    }
+}
