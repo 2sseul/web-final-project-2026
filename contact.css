@@ -65,6 +65,94 @@ main {
     margin-top: 12px;
 }
 
+.contact-desc {
+    margin-top: 12px;
+    color: #75685D;
+    font-size: 15px;
+}
+
+.contact-tab {
+    border-bottom: 1px solid #E3D9CA;
+}
+
+.contact-tab button {
+    margin-bottom: -1px;
+    border-bottom: 2px solid transparent;
+    color: #75685D;
+    font-family: "Gowun Batang", "Nanum Myeongjo", serif;
+    font-size: 18px;
+    transition: color .2s, border-color .2s;
+}
+
+.contact-tab button:hover {
+    color: #2A211B;
+}
+
+.contact-tab button.active {
+    border-color: #2A211B;
+    color: #2A211B;
+}
+
+.contact h3 {
+    font-family: "Gowun Batang", "Nanum Myeongjo", serif;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.field > label:first-child,
+.field > p {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.field em {
+    font-style: normal;
+    color: #D2553A;
+}
+
+.field > p ~ label,
+.field > .check {
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.field input[type="text"],
+.field input[type="tel"],
+.field input[type="email"],
+.field input[type="number"],
+.field input[type="date"],
+.field select,
+.field textarea {
+    border: 1px solid #E3D9CA;
+    border-radius: 6px;
+    background: #FFFDF8;
+    color: #2A211B;
+    font-family: inherit;
+    font-size: 15px;
+    transition: border-color .2s;
+}
+
+.field textarea {
+    resize: vertical;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    outline: none;
+    border-color: #2A211B;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+    color: #A89A8C;
+}
+
+.field input[type="radio"],
+.field input[type="checkbox"] {
+    accent-color: #2A211B;
+}
+
 @media (min-width: 1024px) {
     main {
         padding: 156px 0 100px;
