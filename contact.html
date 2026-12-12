@@ -98,55 +98,76 @@
             </section>
 
             <section class="tab-panel" id="group">
-                <form class="form">
-                    <div class="field">
-                        <p>문의 유형 <em>*</em></p>
-                        <label><input type="radio" name="type" value="school" checked> 학교</label>
-                        <label><input type="radio" name="type" value="org"> 기관</label>
-                        <label><input type="radio" name="type" value="personal"> 개인·소모임</label>
+                <div class="step">
+                    <h3 class="step-title">STEP 1. 일정표에서 원하는 날짜를 눌러주세요</h3>
+                    <div class="cal-wrap">
+                        <div class="cal-box">
+                            <div id="calendar"></div>
+                            <ul class="cal-legend">
+                                <li>정규 수업</li>
+                                <li>예약됨</li>
+                                <li>선택 불가</li>
+                            </ul>
+                        </div>
+
+                        <div class="day-panel">
+                            <h4>날짜를 선택해 주세요</h4>
+                        </div>
                     </div>
-                    <div class="field">
-                        <label>학교·기관명 <em>*</em></label>
-                        <input type="text" name="orgName" placeholder="예) OO초등학교, OO복지관">
-                    </div>
-                    <div class="field">
-                        <label>사업(프로그램)명</label>
-                        <input type="text" name="orgProject" placeholder="예) 학교 밖 늘봄 마을학교">
-                    </div>
-                    <div class="field">
-                        <label>담당자 이름 <em>*</em></label>
-                        <input type="text" name="name" placeholder="홍길동">
-                    </div>
-                    <div class="field">
-                        <label>연락처 <em>*</em></label>
-                        <input type="tel" name="tel" placeholder="010-0000-0000">
-                    </div>
-                    <div class="field">
-                        <label>이메일</label>
-                        <input type="email" name="email" placeholder="선택 입력">
-                    </div>
-                    <div class="field">
-                        <label>예상 인원 <em>*</em></label>
-                        <input type="number" name="people" min="5" placeholder="5명 이상">
-                    </div>
-                    <div class="field">
-                        <p>수업 방식 <em>*</em></p>
-                        <label><input type="radio" name="place" value="visit"> 공방 방문</label>
-                        <label><input type="radio" name="place" value="outreach"> 출강</label>
-                    </div>
-                    <div class="field">
-                        <label>희망 날짜 <em>*</em></label>
-                        <input type="date" name="date">
-                    </div>
-                    <div class="field">
-                        <label>문의 내용</label>
-                        <textarea name="memo" rows="5" placeholder="추가로 전하고 싶은 내용을 적어주세요"></textarea>
-                    </div>
-                    <div class="field">
-                        <label class="check"><input type="checkbox" name="agree"> 개인정보 수집·이용에 동의합니다 (필수)</label>
-                    </div>
-                    <button type="submit" class="btn btn-main">문의 보내기</button>
-                </form>
+                </div>
+
+                <div class="step">
+                    <h3 class="step-title">STEP 2. 문의 내용을 작성해 주세요</h3>
+                    <form class="form">
+                        <div class="field">
+                            <p>문의 유형 <em>*</em></p>
+                            <label><input type="radio" name="type" value="school" checked> 학교</label>
+                            <label><input type="radio" name="type" value="org"> 기관</label>
+                            <label><input type="radio" name="type" value="personal"> 개인·소모임</label>
+                        </div>
+                        <div class="field">
+                            <label>학교·기관명 <em>*</em></label>
+                            <input type="text" name="orgName" placeholder="예) OO초등학교, OO복지관">
+                        </div>
+                        <div class="field">
+                            <label>사업(프로그램)명</label>
+                            <input type="text" name="orgProject" placeholder="예) 학교 밖 늘봄 마을학교">
+                        </div>
+                        <div class="field">
+                            <label>담당자 이름 <em>*</em></label>
+                            <input type="text" name="name" placeholder="홍길동">
+                        </div>
+                        <div class="field">
+                            <label>연락처 <em>*</em></label>
+                            <input type="tel" name="tel" placeholder="010-0000-0000">
+                        </div>
+                        <div class="field">
+                            <label>이메일</label>
+                            <input type="email" name="email" placeholder="선택 입력">
+                        </div>
+                        <div class="field">
+                            <label>예상 인원 <em>*</em></label>
+                            <input type="number" name="people" min="5" placeholder="5명 이상">
+                        </div>
+                        <div class="field">
+                            <p>수업 방식 <em>*</em></p>
+                            <label><input type="radio" name="place" value="visit"> 공방 방문</label>
+                            <label><input type="radio" name="place" value="outreach"> 출강</label>
+                        </div>
+                        <div class="field">
+                            <label>희망 날짜 <em>*</em></label>
+                            <input type="date" name="date">
+                        </div>
+                        <div class="field">
+                            <label>문의 내용</label>
+                            <textarea name="memo" rows="5" placeholder="추가로 전하고 싶은 내용을 적어주세요"></textarea>
+                        </div>
+                        <div class="field">
+                            <label class="check"><input type="checkbox" name="agree"> 개인정보 수집·이용에 동의합니다 (필수)</label>
+                        </div>
+                        <button type="submit" class="btn btn-main">문의 보내기</button>
+                    </form>
+                </div>
             </section>
         </div>
     </main>
@@ -163,6 +184,8 @@
         </div>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fullcalendar/core@6.1.15/locales/ko.global.min.js"></script>
     <script src="js/common.js"></script>
     <script src="js/contact.js"></script>
 </body>

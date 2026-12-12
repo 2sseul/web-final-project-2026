@@ -26,6 +26,33 @@ main {
     display: block;
 }
 
+.step + .step {
+    margin-top: 56px;
+}
+
+.step-title {
+    margin-bottom: 20px;
+}
+
+.cal-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.cal-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+    margin-top: 12px;
+}
+
+.day-panel {
+    min-height: 200px;
+    padding: 20px;
+    background: #F3ECDF;
+}
+
 .form {
     display: flex;
     flex-direction: column;
@@ -148,6 +175,22 @@ main {
 }
 
 @media (min-width: 1024px) {
+    .contact {
+        max-width: 1080px;
+    }
+
+    .cal-wrap {
+        flex-direction: row;
+    }
+
+    .cal-box {
+        flex: 1;
+    }
+
+    .day-panel {
+        flex: 0 0 320px;
+    }
+
     main {
         padding: 156px 0 100px;
     }

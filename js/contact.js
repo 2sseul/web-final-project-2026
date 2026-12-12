@@ -16,4 +16,16 @@ groupBtn.addEventListener('click', function () {
     applyBtn.classList.remove('active');
     groupPanel.classList.add('active');
     applyPanel.classList.remove('active');
+
+    // 숨겨져 있던 달력은 크기를 다시 계산해야 제대로 보임
+    calendar.updateSize();
 });
+
+
+// ===== 날짜 선택 (FullCalendar 라이브러리) =====
+const calendar = new FullCalendar.Calendar(document.querySelector('#calendar'), {
+    initialView: 'dayGridMonth',
+    locale: 'ko',
+});
+
+calendar.render();
