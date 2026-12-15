@@ -111,14 +111,29 @@
                         </div>
 
                         <div class="day-panel">
-                            <h4>날짜를 선택해 주세요</h4>
+                            <h4 class="day-title">날짜를 선택해 주세요</h4>
+                            <p class="day-help">달력에서 날짜를 먼저 눌러주세요.</p>
+                            <ul class="timetable">
+                                <li><button type="button" class="slot">9:00</button></li>
+                                <li><button type="button" class="slot">10:00</button></li>
+                                <li><button type="button" class="slot">11:00</button></li>
+                                <li><button type="button" class="slot">12:00</button></li>
+                                <li><button type="button" class="slot">13:00</button></li>
+                                <li><button type="button" class="slot">14:00</button></li>
+                                <li><button type="button" class="slot">15:00</button></li>
+                                <li><button type="button" class="slot">16:00</button></li>
+                                <li><button type="button" class="slot">17:00</button></li>
+                                <li><button type="button" class="slot">18:00</button></li>
+                                <li><button type="button" class="slot">19:00</button></li>
+                                <li><button type="button" class="slot">20:00</button></li>
+                            </ul>
                         </div>
                     </div>
                 </div>
 
                 <div class="step">
                     <h3 class="step-title">STEP 2. 문의 내용을 작성해 주세요</h3>
-                    <form class="form">
+                    <form class="form" id="group-form">
                         <div class="field">
                             <p>문의 유형 <em>*</em></p>
                             <label><input type="radio" name="type" value="school" checked> 학교</label>
@@ -155,8 +170,12 @@
                             <label><input type="radio" name="place" value="outreach"> 출강</label>
                         </div>
                         <div class="field">
-                            <label>희망 날짜 <em>*</em></label>
-                            <input type="date" name="date">
+                            <label for="group-date">희망 날짜 <em>*</em></label>
+                            <input type="text" id="group-date" name="date" readonly placeholder="STEP 1 일정표에서 날짜를 선택해 주세요">
+                        </div>
+                        <div class="field">
+                            <label for="group-time">희망 시간 <em>*</em></label>
+                            <input type="text" id="group-time" name="time" readonly placeholder="STEP 1 시간표에서 시간을 선택해 주세요">
                         </div>
                         <div class="field">
                             <label>문의 내용</label>

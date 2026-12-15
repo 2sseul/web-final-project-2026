@@ -48,8 +48,64 @@ main {
 }
 
 .day-panel {
-    min-height: 200px;
     padding: 20px;
+    border: 1px solid #E3D9CA;
+    border-radius: 6px;
+    background: #FFFDF8;
+}
+
+.day-title {
+    font-family: "Gowun Batang", "Nanum Myeongjo", serif;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.day-help {
+    margin-top: 4px;
+    color: #75685D;
+    font-size: 12px;
+}
+
+/* 날짜를 고르기 전에는 시간표 숨기기 */
+.timetable {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 12px;
+}
+
+.timetable.open {
+    display: flex;
+}
+
+.slot {
+    width: 100%;
+    height: 100%;
+    padding: 8px 12px;
+    border-radius: 4px;
+    background: #F3ECDF;
+    font-size: 13px;
+    text-align: left;
+    transition: background .15s;
+}
+
+.slot:hover {
+    background: #E3D9CA;
+}
+
+/* 내가 고른 시간 */
+.slot.mine {
+    background: #2A211B;
+    color: #FBF7EF;
+}
+
+/* 달력에서 고른 날짜 */
+.fc .fc-daygrid-day.day-selected {
+    background: #F3ECDF;
+    box-shadow: inset 0 0 0 2px #2A211B;
+}
+
+.field input[readonly] {
     background: #F3ECDF;
 }
 
