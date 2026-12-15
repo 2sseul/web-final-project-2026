@@ -376,8 +376,19 @@ main {
         padding: 24px;
     }
 
+    /* 달력 높이에 맞춰 시간표를 꽉 채우기 */
     .day-panel {
+        display: flex;
+        flex-direction: column;
         flex: 0 0 320px;
+    }
+
+    .timetable {
+        flex: 1;
+    }
+
+    .timetable li {
+        flex: 1;
     }
 
     main {
