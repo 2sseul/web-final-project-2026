@@ -48,7 +48,7 @@ section {
 .hero-desc {
     margin-top: 24px;
     line-height: 1.8;
-    color: #75685D;
+    color: var(--text-sub);
     font-size: 15px;
 }
 
@@ -145,13 +145,13 @@ section {
 }
 
 .tile-cap span {
-    color: #2A211B;
+    color: var(--text);
     font-family: "Gowun Batang", "Nanum Myeongjo", serif;
     font-size: 17px;
 }
 
 .tile-cap .link {
-    color: #2A211B;
+    color: var(--text);
     font-family: "Gowun Batang", "Nanum Myeongjo", serif;
     font-size: 13px;
 }
@@ -192,7 +192,7 @@ section {
 }
 
 .about-txt p {
-    color: #75685D;
+    color: var(--text-sub);
     font-size: 15px;
     line-height: 1.9;
 }
@@ -215,8 +215,8 @@ section {
     gap: 32px 0;
     margin-top: 64px;
     padding: 36px 0;
-    border-top: 1px dashed #2A211B;
-    border-bottom: 1px dashed #2A211B;
+    border-top: 1px dashed var(--text);
+    border-bottom: 1px dashed var(--text);
     font-family: "Gowun Batang", "Nanum Myeongjo", serif;
     font-size: 15px;
     text-align: center;
@@ -320,7 +320,7 @@ section {
     width: 56vw;
     height: 75vw;
     border-radius: 4px;
-    background: #F3ECDF;
+    background: var(--bg-sub);
     transition: width .4s, height .4s;
 }
 
@@ -374,20 +374,20 @@ section {
 .class-tab button {
     height: 36px;
     padding: 0 16px;
-    border: 1px solid #E3D9CA;
+    border: 1px solid var(--line);
     border-radius: 999px;
     font-size: 14px;
     transition: background .2s, color .2s, border-color .2s;
 }
 
 .class-tab button:hover {
-    border-color: #2A211B;
+    border-color: var(--text);
 }
 
 .class-tab button.active {
-    background: #2A211B;
-    border-color: #2A211B;
-    color: #FBF7EF;
+    background: var(--text);
+    border-color: var(--text);
+    color: var(--on-text);
 }
 
 .class-list {
@@ -398,13 +398,13 @@ section {
 
 .class-card {
     overflow: hidden;
-    border: 1px solid #E3D9CA;
+    border: 1px solid var(--line);
     border-radius: 8px;
 }
 
 .class-img {
     aspect-ratio: 4 / 3;
-    background: #F3ECDF;
+    background: var(--bg-sub);
 }
 
 .class-info {
@@ -412,7 +412,7 @@ section {
 }
 
 .class-cate {
-    color: #75685D;
+    color: var(--text-sub);
     font-size: 12px;
 }
 
@@ -425,7 +425,7 @@ section {
 }
 
 .class-meta {
-    color: #75685D;
+    color: var(--text-sub);
     font-size: 13px;
 }
 
@@ -449,7 +449,7 @@ section {
 .ticket {
     display: flex;
     overflow: hidden;
-    border: 1px solid #E3D9CA;
+    border: 1px solid var(--line);
     border-radius: 8px;
 }
 
@@ -473,9 +473,9 @@ section {
     gap: 6px;
     margin-bottom: 14px;
     padding: 5px 14px;
-    border: 1px solid #D2553A;
+    border: 1px solid var(--point);
     border-radius: 999px;
-    color: #D2553A;
+    color: var(--point);
     font-size: 15px;
     font-weight: 700;
 }
@@ -488,7 +488,7 @@ section {
 }
 
 .ticket-info dt {
-    color: #75685D;
+    color: var(--text-sub);
 }
 
 .ticket-body h3 {
@@ -514,7 +514,7 @@ section {
 .scene-list li {
     position: relative;
     aspect-ratio: 1 / 1;
-    background: #F3ECDF;
+    background: var(--bg-sub);
 }
 
 .scene-list li:first-child {
@@ -555,7 +555,7 @@ section {
     display: flex;
     gap: 20px;
     padding: 24px 0 12px;
-    border-top: 1px solid #E3D9CA;
+    border-top: 1px solid var(--line);
 }
 
 .history-list strong {
@@ -578,13 +578,13 @@ section {
 }
 
 .history-list span {
-    color: #75685D;
+    color: var(--text-sub);
     font-size: 15px;
 }
 
 .profile {
     padding-top: 24px;
-    border-top: 1px solid #E3D9CA;
+    border-top: 1px solid var(--line);
 }
 
 .profile img {
@@ -600,7 +600,7 @@ section {
 
 .profile-job {
     margin: 4px 0 32px;
-    color: #75685D;
+    color: var(--text-sub);
     font-size: 15px;
 }
 
@@ -613,7 +613,7 @@ section {
 
 .profile ul {
     margin: 10px 0 28px;
-    color: #75685D;
+    color: var(--text-sub);
     font-size: 16px;
     line-height: 1.8;
     word-break: keep-all;
