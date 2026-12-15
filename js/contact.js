@@ -26,6 +26,13 @@ groupBtn.addEventListener('click', function () {
 const calendar = new FullCalendar.Calendar(document.querySelector('#calendar'), {
     initialView: 'dayGridMonth',
     locale: 'ko',
+    height: 'auto',
+    fixedWeekCount: false,
+    showNonCurrentDates: false,
+    headerToolbar: {
+        left: 'title',
+        right: 'today prev,next',
+    },
 });
 
 calendar.render();

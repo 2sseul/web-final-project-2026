@@ -53,6 +53,132 @@ main {
     background: #F3ECDF;
 }
 
+.cal-box {
+    padding: 16px;
+    border: 1px solid #E3D9CA;
+    border-radius: 6px;
+    background: #FFFDF8;
+}
+
+.cal-legend {
+    color: #75685D;
+    font-size: 12px;
+}
+
+/* FullCalendar 기본 모양 수정 */
+.fc {
+    font-size: 13px;
+}
+
+.fc .fc-toolbar-title {
+    font-family: "Gowun Batang", "Nanum Myeongjo", serif;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.fc .fc-button,
+.fc .fc-button-primary:disabled {
+    border: 1px solid #E3D9CA;
+    border-radius: 999px;
+    background: transparent;
+    color: #2A211B;
+    box-shadow: none;
+}
+
+.fc .fc-button-primary:hover,
+.fc .fc-button-primary:not(:disabled):active {
+    border-color: #2A211B;
+    background: #F3ECDF;
+    color: #2A211B;
+}
+
+.fc .fc-button:focus,
+.fc .fc-button-primary:not(:disabled):active:focus {
+    box-shadow: none;
+}
+
+.fc .fc-button-group > .fc-button:first-child {
+    border-radius: 999px 0 0 999px;
+}
+
+.fc .fc-button-group > .fc-button:last-child {
+    border-radius: 0 999px 999px 0;
+}
+
+.fc .fc-scrollgrid,
+.fc-theme-standard td,
+.fc-theme-standard th {
+    border-color: #E3D9CA;
+    border-left: none;
+    border-right: none;
+}
+
+.fc-theme-standard th,
+.fc .fc-scrollgrid {
+    border-top: none;
+}
+
+.fc .fc-col-header-cell {
+    padding: 8px 0;
+    color: #75685D;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.fc .fc-day-sun .fc-col-header-cell-cushion,
+.fc .fc-day-sun .fc-daygrid-day-number {
+    color: #D2553A;
+}
+
+/* 요일 줄 흰 배경, 빈 날짜 칸 회색 배경 없애기 */
+.fc .fc-scrollgrid-section-sticky > *,
+.fc .fc-day-disabled {
+    background: transparent;
+}
+
+.fc .fc-daygrid-day-top {
+    flex-direction: row;
+}
+
+.fc .fc-daygrid-day-number {
+    padding: 6px 8px;
+}
+
+.fc .fc-daygrid-day-frame {
+    min-height: 56px;
+}
+
+/* 오늘: 노란 칸 대신 숫자에 동그라미 */
+.fc .fc-daygrid-day.fc-day-today {
+    background: transparent;
+}
+
+.fc .fc-day-today .fc-daygrid-day-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    margin: 4px;
+    padding: 0;
+    border-radius: 50%;
+    background: #2A211B;
+    color: #FBF7EF;
+}
+
+.fc .fc-day-past .fc-daygrid-day-number {
+    opacity: .35;
+}
+
+.fc .fc-daygrid-day:not(.fc-day-past) {
+    cursor: pointer;
+    transition: background .15s;
+}
+
+.fc .fc-daygrid-day:not(.fc-day-past):hover {
+    background: #F3ECDF;
+}
+
 .form {
     display: flex;
     flex-direction: column;
@@ -174,6 +300,12 @@ main {
     accent-color: #2A211B;
 }
 
+@media (min-width: 768px) {
+    .fc .fc-daygrid-day-frame {
+        min-height: 96px;
+    }
+}
+
 @media (min-width: 1024px) {
     .contact {
         max-width: 1080px;
@@ -185,6 +317,7 @@ main {
 
     .cal-box {
         flex: 1;
+        padding: 24px;
     }
 
     .day-panel {
