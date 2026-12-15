@@ -100,6 +100,65 @@ main {
     color: #FBF7EF;
 }
 
+/* 범례 동그라미 */
+.dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin-right: 4px;
+    border-radius: 50%;
+}
+
+.dot.program {
+    background: #26473D;
+}
+
+.dot.booked {
+    background: #D2553A;
+}
+
+.dot.closed {
+    background: #E3D9CA;
+}
+
+/* 달력 일정 */
+.fc .fc-daygrid-event {
+    margin: 0 4px 3px;
+    padding: 2px 6px;
+    border: none;
+    border-left: 3px solid;
+    border-radius: 3px;
+    background: #F3ECDF;
+    color: #2A211B;
+    font-size: 11px;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.fc .fc-daygrid-event .fc-event-time {
+    font-weight: 600;
+}
+
+.fc .fc-daygrid-event .fc-event-title {
+    font-weight: 400;
+}
+
+.fc .fc-daygrid-event-dot {
+    display: none;
+}
+
+.fc .ev-program {
+    border-color: #26473D;
+}
+
+.fc .ev-booked {
+    border-color: #D2553A;
+}
+
+.fc .fc-day-past .fc-daygrid-event {
+    opacity: .35;
+}
+
 /* 달력에서 고른 날짜 */
 .fc .fc-daygrid-day.day-selected {
     background: #F3ECDF;

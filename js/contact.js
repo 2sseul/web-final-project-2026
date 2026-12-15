@@ -37,6 +37,31 @@ const calendar = new FullCalendar.Calendar(document.querySelector('#calendar'), 
         left: 'title',
         right: 'today prev,next',
     },
+    eventTimeFormat: {
+        hour: '2-digit',
+        minute: '2-digit',
+        hour12: false,
+    },
+    // 공방 일정 (ev-program: 정규 수업, ev-booked: 예약됨)
+    events: [
+        { title: '캘리 (복지관)', start: '2026-12-01T10:00', end: '2026-12-01T12:00', classNames: ['ev-program'] },
+        { title: '늘봄 라탄', start: '2026-12-02T16:00', end: '2026-12-02T18:00', classNames: ['ev-program'] },
+        { title: '예약됨', start: '2026-12-05T14:00', end: '2026-12-05T16:00', classNames: ['ev-booked'] },
+        { title: '캘리 (복지관)', start: '2026-12-08T10:00', end: '2026-12-08T12:00', classNames: ['ev-program'] },
+        { title: '늘봄 라탄', start: '2026-12-09T16:00', end: '2026-12-09T18:00', classNames: ['ev-program'] },
+        { title: '예약됨', start: '2026-12-12T13:00', end: '2026-12-12T15:00', classNames: ['ev-booked'] },
+        { title: '캘리 (복지관)', start: '2026-12-15T10:00', end: '2026-12-15T12:00', classNames: ['ev-program'] },
+        { title: '늘봄 라탄', start: '2026-12-16T16:00', end: '2026-12-16T18:00', classNames: ['ev-program'] },
+        { title: '예약됨', start: '2026-12-17T10:00', end: '2026-12-17T12:00', classNames: ['ev-booked'] },
+        { title: '예약됨', start: '2026-12-18T14:00', end: '2026-12-18T16:00', classNames: ['ev-booked'] },
+        { title: '캘리 (복지관)', start: '2026-12-22T10:00', end: '2026-12-22T12:00', classNames: ['ev-program'] },
+        { title: '늘봄 라탄', start: '2026-12-23T16:00', end: '2026-12-23T18:00', classNames: ['ev-program'] },
+        { title: '캘리 (복지관)', start: '2026-12-29T10:00', end: '2026-12-29T12:00', classNames: ['ev-program'] },
+        { title: '늘봄 라탄', start: '2026-12-30T16:00', end: '2026-12-30T18:00', classNames: ['ev-program'] },
+        { title: '캘리 (복지관)', start: '2027-01-05T10:00', end: '2027-01-05T12:00', classNames: ['ev-program'] },
+        { title: '예약됨', start: '2027-01-08T13:00', end: '2027-01-08T15:00', classNames: ['ev-booked'] },
+        { title: '캘리 (복지관)', start: '2027-01-12T10:00', end: '2027-01-12T12:00', classNames: ['ev-program'] },
+    ],
     // 날짜 칸을 눌렀을 때
     dateClick: function (info) {
         selectDate(info);
