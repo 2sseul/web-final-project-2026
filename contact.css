@@ -56,14 +56,15 @@ main {
 
 .day-title {
     font-family: "Gowun Batang", "Nanum Myeongjo", serif;
-    font-size: 20px;
+    font-size: 22px;
     font-weight: 400;
 }
 
 .day-help {
-    margin-top: 4px;
+    margin-top: 6px;
     color: #75685D;
-    font-size: 12px;
+    font-size: 14px;
+    line-height: 1.5;
 }
 
 /* 날짜를 고르기 전에는 시간표 숨기기 */
@@ -84,7 +85,7 @@ main {
     padding: 8px 12px;
     border-radius: 4px;
     background: #F3ECDF;
-    font-size: 13px;
+    font-size: 15px;
     text-align: left;
     transition: background .15s;
 }
@@ -364,7 +365,7 @@ main {
 
 @media (min-width: 1024px) {
     .contact {
-        max-width: 1080px;
+        max-width: 1280px;
     }
 
     .cal-wrap {
@@ -380,7 +381,7 @@ main {
     .day-panel {
         display: flex;
         flex-direction: column;
-        flex: 0 0 320px;
+        flex: 0 0 360px;
     }
 
     .timetable {
