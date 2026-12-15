@@ -38,6 +38,7 @@ section {
 .hero-title {
     max-width: 1240px;
     margin: 0 auto;
+    padding: 0 20px;
     font-family: "Gowun Batang", "Nanum Myeongjo", serif;
     font-size: 26px;
     font-weight: 400;

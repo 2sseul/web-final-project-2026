@@ -59,6 +59,7 @@ body.dark {
 body {
     background: var(--bg);
     color: var(--text);
+    word-break: keep-all;
     transition: background .3s, color .3s;
 }
 
@@ -243,6 +244,87 @@ body.dark .logo img {
     justify-content: center;
 }
 
+/* 햄버거 버튼 (모바일, 태블릿에서만 보임) */
+.btn-menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    width: 36px;
+    height: 36px;
+}
+
+.btn-menu span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    margin: 0 auto;
+    background: var(--text);
+}
+
+/* 모바일 메뉴: 평소엔 숨기고 .open이 붙으면 보이기 */
+.m-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 200;
+    width: 100%;
+    height: 100%;
+    visibility: hidden;
+}
+
+.m-nav.open {
+    visibility: visible;
+}
+
+.m-nav-dim {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(23, 19, 15, .45);
+}
+
+/* 오른쪽에서 밀려 들어오는 패널 */
+.m-nav-panel {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    width: 84%;
+    max-width: 340px;
+    height: 100%;
+    padding: 20px 28px 32px;
+    background: var(--bg);
+    transform: translateX(100%);
+    transition: transform .35s;
+}
+
+.m-nav.open .m-nav-panel {
+    transform: translateX(0);
+}
+
+.m-nav .btn-close {
+    margin-left: auto;
+    font-size: 30px;
+    line-height: 1;
+}
+
+.m-nav ul {
+    margin: 32px 0 auto;
+}
+
+.m-nav li a {
+    display: block;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--line);
+    color: var(--text);
+    font-family: "Gowun Batang", "Nanum Myeongjo", serif;
+    font-size: 22px;
+}
+
 .footer {
     padding: 40px 0;
     background: var(--footer-bg);
@@ -325,6 +407,10 @@ body.dark .logo img {
 
     .header .btn-contact {
         display: inline-flex;
+    }
+
+    .btn-menu {
+        display: none;
     }
 
     .sec-title {
