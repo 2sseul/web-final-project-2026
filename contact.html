@@ -50,20 +50,22 @@
             <section class="tab-panel active" id="apply">
                 <form class="form">
                     <div class="field">
-                        <label>신청 프로그램 <em>*</em></label>
-                        <select name="program">
+                        <label for="apply-program">신청 프로그램 <em>*</em></label>
+                        <select id="apply-program" name="program">
                             <option value="">프로그램을 선택해 주세요</option>
                             <option>2027 학교 밖 늘봄 가죽공예 1타임</option>
                             <option>2027 학교 밖 늘봄 가죽공예 2타임</option>
                         </select>
+                        <p class="error-msg">신청할 프로그램을 선택해 주세요.</p>
                     </div>
                     <div class="field">
-                        <label>학생 이름 <em>*</em></label>
-                        <input type="text" name="name" placeholder="홍길동">
+                        <label for="apply-name">학생 이름 <em>*</em></label>
+                        <input type="text" id="apply-name" name="name" placeholder="홍길동">
+                        <p class="error-msg">학생 이름을 입력해 주세요.</p>
                     </div>
                     <div class="field">
-                        <label>학년 <em>*</em></label>
-                        <select name="grade">
+                        <label for="apply-grade">학년 <em>*</em></label>
+                        <select id="apply-grade" name="grade">
                             <option value="">선택</option>
                             <option>초등 3학년</option>
                             <option>초등 4학년</option>
@@ -73,27 +75,33 @@
                             <option>중학 2학년</option>
                             <option>중학 3학년</option>
                         </select>
+                        <p class="error-msg">학년을 선택해 주세요.</p>
                     </div>
                     <div class="field">
-                        <label>학교 <em>*</em></label>
-                        <input type="text" name="school" placeholder="학교 이름">
+                        <label for="apply-school">학교 <em>*</em></label>
+                        <input type="text" id="apply-school" name="school" placeholder="학교 이름">
+                        <p class="error-msg">학교 이름을 입력해 주세요.</p>
                     </div>
                     <div class="field">
-                        <label>주소 <em>*</em></label>
-                        <input type="text" name="address" placeholder="예) 전주시 완산구 OO로 00">
+                        <label for="apply-address">주소 <em>*</em></label>
+                        <input type="text" id="apply-address" name="address" placeholder="예) 전주시 완산구 OO로 00">
+                        <p class="error-msg">주소를 입력해 주세요.</p>
                     </div>
                     <div class="field">
-                        <label>보호자 연락처 <em>*</em></label>
-                        <input type="tel" name="tel" placeholder="010-0000-0000">
+                        <label for="apply-tel">보호자 연락처 <em>*</em></label>
+                        <input type="tel" id="apply-tel" name="tel" placeholder="010-0000-0000">
+                        <p class="error-msg">보호자 연락처를 입력해 주세요.</p>
                     </div>
                     <div class="field">
-                        <label>이메일 <em>*</em></label>
-                        <input type="email" name="email" placeholder="example@mail.com">
+                        <label for="apply-email">이메일 <em>*</em></label>
+                        <input type="email" id="apply-email" name="email" placeholder="example@mail.com">
+                        <p class="error-msg">이메일을 형식에 맞게 입력해 주세요. (예: example@mail.com)</p>
                     </div>
                     <div class="field">
-                        <label class="check"><input type="checkbox" name="agree"> 개인정보 수집·이용에 동의합니다 (필수)</label>
+                        <label class="check" id="apply-agree-label"><input type="checkbox" id="apply-agree" name="agree"> 개인정보 수집·이용에 동의합니다 (필수)</label>
+                        <p class="error-msg">개인정보 수집·이용에 동의해 주세요.</p>
                     </div>
-                    <button type="submit" class="btn btn-main">신청하기</button>
+                    <button type="button" class="btn btn-main" id="apply-submit">신청하기</button>
                 </form>
             </section>
 
@@ -139,50 +147,58 @@
                             <label><input type="radio" name="type" value="personal"> 개인·소모임</label>
                         </div>
                         <div class="field">
-                            <label>학교·기관명 <em>*</em></label>
-                            <input type="text" name="orgName" placeholder="예) OO초등학교, OO복지관">
+                            <label for="group-org">학교·기관명 <em>*</em></label>
+                            <input type="text" id="group-org" name="orgName" placeholder="예) OO초등학교, OO복지관">
+                            <p class="error-msg">학교 또는 기관 이름을 입력해 주세요.</p>
                         </div>
                         <div class="field">
-                            <label>사업(프로그램)명</label>
-                            <input type="text" name="orgProject" placeholder="예) 학교 밖 늘봄 마을학교">
+                            <label for="group-project">사업(프로그램)명</label>
+                            <input type="text" id="group-project" name="orgProject" placeholder="예) 학교 밖 늘봄 마을학교">
                         </div>
                         <div class="field">
-                            <label>담당자 이름 <em>*</em></label>
-                            <input type="text" name="name" placeholder="홍길동">
+                            <label for="group-name">담당자 이름 <em>*</em></label>
+                            <input type="text" id="group-name" name="name" placeholder="홍길동">
+                            <p class="error-msg">담당자 이름을 입력해 주세요.</p>
                         </div>
                         <div class="field">
-                            <label>연락처 <em>*</em></label>
-                            <input type="tel" name="tel" placeholder="010-0000-0000">
+                            <label for="group-tel">연락처 <em>*</em></label>
+                            <input type="tel" id="group-tel" name="tel" placeholder="010-0000-0000">
+                            <p class="error-msg">연락처를 입력해 주세요.</p>
                         </div>
                         <div class="field">
-                            <label>이메일</label>
-                            <input type="email" name="email" placeholder="선택 입력">
+                            <label for="group-email">이메일 <em>*</em></label>
+                            <input type="email" id="group-email" name="email" placeholder="example@mail.com">
+                            <p class="error-msg">이메일을 형식에 맞게 입력해 주세요. (예: example@mail.com)</p>
                         </div>
                         <div class="field">
-                            <label>예상 인원 <em>*</em></label>
-                            <input type="number" name="people" min="5" placeholder="5명 이상">
+                            <label for="group-people">예상 인원 <em>*</em></label>
+                            <input type="number" id="group-people" name="people" min="5" placeholder="5명 이상">
+                            <p class="error-msg">예상 인원을 입력해 주세요.</p>
                         </div>
                         <div class="field">
                             <p>수업 방식 <em>*</em></p>
-                            <label><input type="radio" name="place" value="visit"> 공방 방문</label>
+                            <label><input type="radio" name="place" value="visit" checked> 공방 방문</label>
                             <label><input type="radio" name="place" value="outreach"> 출강</label>
                         </div>
                         <div class="field">
                             <label for="group-date">희망 날짜 <em>*</em></label>
                             <input type="text" id="group-date" name="date" readonly placeholder="STEP 1 일정표에서 날짜를 선택해 주세요">
+                            <p class="error-msg">STEP 1 일정표에서 날짜를 선택해 주세요.</p>
                         </div>
                         <div class="field">
                             <label for="group-time">희망 시간 <em>*</em></label>
                             <input type="text" id="group-time" name="time" readonly placeholder="STEP 1 시간표에서 시간을 선택해 주세요">
+                            <p class="error-msg">STEP 1 시간표에서 시간을 선택해 주세요.</p>
                         </div>
                         <div class="field">
-                            <label>문의 내용</label>
-                            <textarea name="memo" rows="5" placeholder="추가로 전하고 싶은 내용을 적어주세요"></textarea>
+                            <label for="group-memo">문의 내용</label>
+                            <textarea id="group-memo" name="memo" rows="5" placeholder="추가로 전하고 싶은 내용을 적어주세요"></textarea>
                         </div>
                         <div class="field">
-                            <label class="check"><input type="checkbox" name="agree"> 개인정보 수집·이용에 동의합니다 (필수)</label>
+                            <label class="check" id="group-agree-label"><input type="checkbox" id="group-agree" name="agree"> 개인정보 수집·이용에 동의합니다 (필수)</label>
+                            <p class="error-msg">개인정보 수집·이용에 동의해 주세요.</p>
                         </div>
-                        <button type="submit" class="btn btn-main">문의 보내기</button>
+                        <button type="button" class="btn btn-main" id="group-submit">문의 보내기</button>
                     </form>
                 </div>
             </section>
@@ -200,6 +216,14 @@
             <p class="copyright">&copy; 2026 맹그노니 공방. All rights reserved.</p>
         </div>
     </footer>
+
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-box">
+            <h2 class="modal-title" id="modal-title">접수되었어요</h2>
+            <p class="modal-msg">남겨주신 연락처로 확인 후 연락드릴게요.</p>
+            <button type="button" class="btn btn-main modal-close">확인</button>
+        </div>
+    </div>
 
     <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@fullcalendar/core@6.1.15/locales/ko.global.min.js"></script>

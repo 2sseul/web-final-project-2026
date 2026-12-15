@@ -123,3 +123,97 @@ function updateTime() {
 
     timeInput.value = text;
 }
+
+
+// ===== 폼 에러 확인 =====
+let isValid = true;
+
+// 비어 있으면 .error 붙이기, 채워져 있으면 떼기
+function checkEmpty(input) {
+    if (input.value === '') {
+        input.classList.add('error');
+        isValid = false;
+    } else {
+        input.classList.remove('error');
+    }
+}
+
+// 이메일 형식 확인: @와 . 이 모두 들어 있어야 통과
+function checkEmail(input) {
+    if (input.value.includes('@') === false) {
+        input.classList.add('error');
+        isValid = false;
+    } else if (input.value.includes('.') === false) {
+        input.classList.add('error');
+        isValid = false;
+    } else {
+        input.classList.remove('error');
+    }
+}
+
+// 개인정보 동의 체크 확인
+function checkAgree(checkbox, label) {
+    if (checkbox.checked) {
+        label.classList.remove('error');
+    } else {
+        label.classList.add('error');
+        isValid = false;
+    }
+}
+
+
+// ===== 성공 모달 =====
+const modal = document.querySelector('.modal');
+const modalTitle = document.querySelector('.modal-title');
+const modalClose = document.querySelector('.modal-close');
+
+function openModal(title) {
+    modalTitle.textContent = title;
+    modal.classList.add('open');
+}
+
+modalClose.addEventListener('click', function () {
+    modal.classList.remove('open');
+});
+
+
+// ===== 프로그램 수강 신청 =====
+const applySubmit = document.querySelector('#apply-submit');
+
+applySubmit.addEventListener('click', function () {
+    isValid = true;
+
+    checkEmpty(document.querySelector('#apply-program'));
+    checkEmpty(document.querySelector('#apply-name'));
+    checkEmpty(document.querySelector('#apply-grade'));
+    checkEmpty(document.querySelector('#apply-school'));
+    checkEmpty(document.querySelector('#apply-address'));
+    checkEmpty(document.querySelector('#apply-tel'));
+    checkEmail(document.querySelector('#apply-email'));
+    checkAgree(document.querySelector('#apply-agree'), document.querySelector('#apply-agree-label'));
+
+    if (isValid) {
+        openModal('수강 신청이 접수되었어요');
+    }
+});
+
+
+// ===== 단체·출강 문의 =====
+const groupSubmit = document.querySelector('#group-submit');
+
+groupSubmit.addEventListener('click', function () {
+    isValid = true;
+
+    checkEmpty(document.querySelector('#group-org'));
+    checkEmpty(document.querySelector('#group-name'));
+    checkEmpty(document.querySelector('#group-tel'));
+    checkEmail(document.querySelector('#group-email'));
+    checkEmpty(document.querySelector('#group-people'));
+    checkEmpty(dateInput);
+    checkEmpty(timeInput);
+    checkAgree(document.querySelector('#group-agree'), document.querySelector('#group-agree-label'));
+
+    if (isValid) {
+        openModal('단체·출강 문의가 접수되었어요');
+    }
+});

@@ -416,6 +416,72 @@ main {
     accent-color: #2A211B;
 }
 
+/* 폼 에러: JS가 입력칸에 .error를 붙이면 테두리가 빨개지고 바로 아래 메시지가 보임 */
+.field .error-msg {
+    display: none;
+    margin-top: 6px;
+    color: #D2553A;
+    font-size: 13px;
+}
+
+.field input.error,
+.field select.error {
+    border-color: #D2553A;
+}
+
+.field .check.error {
+    color: #D2553A;
+}
+
+.field .error + .error-msg {
+    display: block;
+}
+
+/* 성공 모달 */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 300;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    background: rgba(23, 19, 15, .55);
+}
+
+.modal.open {
+    display: flex;
+}
+
+.modal-box {
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 28px 28px;
+    border-radius: 8px;
+    background: #FFFDF8;
+    text-align: center;
+}
+
+.modal-title {
+    font-family: "Gowun Batang", "Nanum Myeongjo", serif;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.modal-msg {
+    margin: 10px 0 24px;
+    color: #75685D;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.modal-close {
+    width: 100%;
+}
+
 @media (min-width: 768px) {
     .fc .fc-daygrid-day-frame {
         min-height: 96px;
