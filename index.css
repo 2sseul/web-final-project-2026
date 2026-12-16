@@ -419,6 +419,7 @@ section {
 
 .class-card {
     position: relative;
+    cursor: pointer;
     top: 0;
     height: 100%;
     overflow: hidden;
@@ -479,6 +480,7 @@ section {
 
 .ticket {
     position: relative;
+    cursor: pointer;
     top: 0;
     display: flex;
     height: 100%;

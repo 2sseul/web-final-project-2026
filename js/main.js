@@ -20,12 +20,17 @@ modalWraps.forEach(function (wrap) {
     const openBtn = wrap.querySelector('.modal-open');
     const modal = wrap.querySelector('.modal');
     const closeBtn = wrap.querySelector('.modal-close');
+    const modalDim = wrap.querySelector('.modal-dim');
 
     openBtn.addEventListener('click', function () {
         modal.classList.add('open');
     });
 
     closeBtn.addEventListener('click', function () {
+        modal.classList.remove('open');
+    });
+
+    modalDim.addEventListener('click', function () {
         modal.classList.remove('open');
     });
 });

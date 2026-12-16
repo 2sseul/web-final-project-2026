@@ -369,7 +369,16 @@ body.dark .logo img {
     display: flex;
 }
 
+.modal-dim {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
 .modal-box {
+    position: relative;
     width: 100%;
     max-width: 960px;
     max-height: 90vh;
