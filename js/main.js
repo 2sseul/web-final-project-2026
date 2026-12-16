@@ -30,3 +30,46 @@ modalWraps.forEach(function (wrap) {
         modal.classList.remove('open');
     });
 });
+
+// 클래스 분야 탭 필터
+// 누른 탭 글자와 카드의 분야(.class-cate) 글자가 같은 카드만 보여줌
+const classTabs = document.querySelectorAll('.class-tab button');
+const classItems = document.querySelectorAll('.class-list > li');
+const classEmpty = document.querySelector('.class-empty');
+
+classTabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+        // 누른 탭만 진하게
+        classTabs.forEach(function (item) {
+            item.classList.remove('active');
+        });
+        tab.classList.add('active');
+
+        const pick = tab.textContent;
+        let count = 0;
+
+        classItems.forEach(function (item) {
+            const cate = item.querySelector('.class-cate').textContent;
+
+            if (pick === '전체') {
+                item.classList.remove('hide');
+                count = count + 1;
+            } else if (cate === pick) {
+                item.classList.remove('hide');
+                count = count + 1;
+            } else {
+                item.classList.add('hide');
+            }
+        });
+
+        // 보이는 카드가 없으면 안내 문구 보여주기
+        if (count === 0) {
+            classEmpty.classList.add('show');
+        } else {
+            classEmpty.classList.remove('show');
+        }
+
+        // 카드 위치가 바뀌었으니 AOS에 다시 계산하라고 알려줌
+        AOS.refresh();
+    });
+});

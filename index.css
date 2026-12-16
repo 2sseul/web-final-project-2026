@@ -397,6 +397,23 @@ section {
     gap: 12px;
 }
 
+/* 분야 탭에서 고른 분야가 아닌 카드는 숨김 */
+.class-list li.hide {
+    display: none;
+}
+
+/* 고른 분야에 클래스가 하나도 없을 때 보이는 안내 */
+.class-empty {
+    display: none;
+    padding: 48px 0;
+    color: var(--text-sub);
+    text-align: center;
+}
+
+.class-empty.show {
+    display: block;
+}
+
 .class-card {
     position: relative;
     top: 0;
