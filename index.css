@@ -398,9 +398,20 @@ section {
 }
 
 .class-card {
+    position: relative;
+    top: 0;
+    height: 100%;
     overflow: hidden;
     border: 1px solid var(--line);
     border-radius: 8px;
+    background: var(--bg);
+    transition: top .3s, box-shadow .3s;
+}
+
+/* 마우스를 올리면 카드가 살짝 떠오름 */
+.class-card:hover {
+    top: -6px;
+    box-shadow: 0 12px 24px rgba(42, 33, 27, .12);
 }
 
 .class-img {
@@ -448,10 +459,20 @@ section {
 }
 
 .ticket {
+    position: relative;
+    top: 0;
     display: flex;
+    height: 100%;
     overflow: hidden;
     border: 1px solid var(--line);
     border-radius: 8px;
+    background: var(--bg);
+    transition: top .3s, box-shadow .3s;
+}
+
+.ticket:hover {
+    top: -6px;
+    box-shadow: 0 12px 24px rgba(42, 33, 27, .12);
 }
 
 .ticket-poster {

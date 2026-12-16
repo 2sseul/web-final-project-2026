@@ -8,6 +8,7 @@
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Instrument+Serif:ital@0;1&display=swap">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
     <link rel="stylesheet" href="common.css">
     <link rel="stylesheet" href="index.css">
 </head>
@@ -57,21 +58,21 @@
 
     <main>
         <section class="hero">
-            <p class="hero-label">CRAFTED WITH JOY</p>
-            <h2 class="hero-title">
+            <p class="hero-label" data-aos="fade-up">CRAFTED WITH JOY</p>
+            <h2 class="hero-title" data-aos="fade-up" data-aos-delay="150">
                 취향을 담고 손길을 더해 일상에 놓일 작은 작품을 만듭니다.<br>
                 여섯 가지 공예를 만나는 곳, 맹그노니 공방
             </h2>
-            <p class="hero-desc">
+            <p class="hero-desc" data-aos="fade-up" data-aos-delay="300">
                 30년간 미술을 가르쳐 온 공방지기가<br>
                 첫 시작부터 완성까지 함께합니다.
             </p>
-            <div class="hero-btns">
+            <div class="hero-btns" data-aos="fade-up" data-aos-delay="450">
                 <a href="#program" class="btn btn-main">모집 중인 프로그램</a>
                 <a href="contact.html#group" class="btn btn-line">단체·출강 문의</a>
             </div>
 
-            <div class="marquee">
+            <div class="marquee" data-aos="fade-up" data-aos-delay="600">
                 <ul class="track">
                     <li class="tile">
                         <div class="tile-box">
@@ -256,11 +257,11 @@
         <section id="about" class="about">
             <div class="inner">
                 <div class="about-wrap">
-                    <div class="about-img">
+                    <div class="about-img" data-aos="fade-up">
                         <img src="assets/main.png" alt="공방에서 가죽을 재단하는 공방지기">
                         <span class="sticker about-sticker">Since<br>2020</span>
                     </div>
-                    <div class="about-txt">
+                    <div class="about-txt" data-aos="fade-up" data-aos-delay="150">
                         <p class="sec-label">ABOUT</p>
                         <h2 class="sec-title">손으로 만드는 즐거움,<br>맹그노니</h2>
                         <p>
@@ -287,7 +288,7 @@
                     </div>
                 </div>
 
-                <ul class="field-list">
+                <ul class="field-list" data-aos="fade-up">
                     <li><span class="field-circle cate-leather"><img src="assets/icons/01_leather_craft.svg" alt="" class="field-icon"></span>가죽공예</li>
                     <li><span class="field-circle cate-fabric"><img src="assets/icons/02_fabric_art.svg" alt="" class="field-icon"></span>천아트</li>
                     <li><span class="field-circle cate-rattan"><img src="assets/icons/03_rattan.svg" alt="" class="field-icon"></span>라탄</li>
@@ -300,13 +301,13 @@
 
         <section id="gallery" class="gallery">
             <div class="inner">
-                <div class="sec-head center">
+                <div class="sec-head center" data-aos="fade-up">
                     <p class="sec-label">GALLERY</p>
                     <h2 class="sec-title">공방지기의 작품</h2>
                 </div>
             </div>
 
-            <div class="swiper gallery-swiper">
+            <div class="swiper gallery-swiper" data-aos="fade-up" data-aos-delay="150">
                 <div class="swiper-wrapper">
                     <div class="swiper-slide">
                         <div class="slide-inner thumb">
@@ -399,7 +400,7 @@
 
         <section id="class" class="class">
             <div class="inner">
-                <div class="sec-head center">
+                <div class="sec-head center" data-aos="fade-up">
                     <p class="sec-label">CLASS</p>
                     <h2 class="sec-title">수업에서 만들 수 있어요</h2>
                 </div>
@@ -415,92 +416,108 @@
                 </div>
 
                 <ul class="class-list">
-                    <li class="class-card">
-                        <div class="class-img thumb">
-                            <img class="thumb-photo" src="assets/classes/cardwallet.jpeg" alt="가죽 카드지갑">
-                        </div>
-                        <div class="class-info">
-                            <p class="class-cate">가죽</p>
-                            <h3>가죽 카드지갑</h3>
-                            <p class="class-meta">2시간</p>
-                            <button type="button" class="link class-link">자세히 보기 →</button>
-                        </div>
-                    </li>
-                    <li class="class-card">
-                        <div class="class-img thumb">
-                            <img class="thumb-photo" src="assets/classes/leather_diary.jpeg" alt="가죽 다이어리 케이스">
-                        </div>
-                        <div class="class-info">
-                            <p class="class-cate">가죽</p>
-                            <h3>가죽 다이어리 케이스</h3>
-                            <p class="class-meta">3시간</p>
-                            <button type="button" class="link class-link">자세히 보기 →</button>
+                    <li data-aos="fade-up">
+                        <div class="class-card">
+                            <div class="class-img thumb">
+                                <img class="thumb-photo" src="assets/classes/cardwallet.jpeg" alt="가죽 카드지갑">
+                            </div>
+                            <div class="class-info">
+                                <p class="class-cate">가죽</p>
+                                <h3>가죽 카드지갑</h3>
+                                <p class="class-meta">2시간</p>
+                                <button type="button" class="link class-link">자세히 보기 →</button>
+                            </div>
                         </div>
                     </li>
-                    <li class="class-card">
-                        <div class="class-img thumb">
-                            <img class="thumb-photo" src="assets/classes/minibag.jpeg" alt="가죽 미니 크로스백">
-                        </div>
-                        <div class="class-info">
-                            <p class="class-cate">가죽</p>
-                            <h3>가죽 미니 크로스백</h3>
-                            <p class="class-meta">3시간</p>
-                            <button type="button" class="link class-link">자세히 보기 →</button>
-                        </div>
-                    </li>
-                    <li class="class-card">
-                        <div class="class-img thumb">
-                            <img class="thumb-photo" src="assets/classes/car.jpeg" alt="가죽 차키 케이스">
-                        </div>
-                        <div class="class-info">
-                            <p class="class-cate">가죽</p>
-                            <h3>가죽 차키 케이스</h3>
-                            <p class="class-meta">2시간</p>
-                            <button type="button" class="link class-link">자세히 보기 →</button>
+                    <li data-aos="fade-up" data-aos-delay="100">
+                        <div class="class-card">
+                            <div class="class-img thumb">
+                                <img class="thumb-photo" src="assets/classes/leather_diary.jpeg" alt="가죽 다이어리 케이스">
+                            </div>
+                            <div class="class-info">
+                                <p class="class-cate">가죽</p>
+                                <h3>가죽 다이어리 케이스</h3>
+                                <p class="class-meta">3시간</p>
+                                <button type="button" class="link class-link">자세히 보기 →</button>
+                            </div>
                         </div>
                     </li>
-                    <li class="class-card">
-                        <div class="class-img thumb">
-                            <img class="thumb-photo" src="assets/classes/pouch.jpeg" alt="가죽 박스 파우치">
-                        </div>
-                        <div class="class-info">
-                            <p class="class-cate">가죽</p>
-                            <h3>가죽 박스 파우치</h3>
-                            <p class="class-meta">3시간</p>
-                            <button type="button" class="link class-link">자세히 보기 →</button>
-                        </div>
-                    </li>
-                    <li class="class-card">
-                        <div class="class-img thumb">
-                            <img class="thumb-photo" src="assets/classes/calli.jpeg" alt="천아트 꽃 빗자루">
-                        </div>
-                        <div class="class-info">
-                            <p class="class-cate">천아트</p>
-                            <h3>천아트 꽃 빗자루</h3>
-                            <p class="class-meta">2시간</p>
-                            <button type="button" class="link class-link">자세히 보기 →</button>
+                    <li data-aos="fade-up" data-aos-delay="200">
+                        <div class="class-card">
+                            <div class="class-img thumb">
+                                <img class="thumb-photo" src="assets/classes/minibag.jpeg" alt="가죽 미니 크로스백">
+                            </div>
+                            <div class="class-info">
+                                <p class="class-cate">가죽</p>
+                                <h3>가죽 미니 크로스백</h3>
+                                <p class="class-meta">3시간</p>
+                                <button type="button" class="link class-link">자세히 보기 →</button>
+                            </div>
                         </div>
                     </li>
-                    <li class="class-card">
-                        <div class="class-img thumb">
-                            <img class="thumb-photo" src="assets/classes/doma.jpeg" alt="캘리 우드버닝 도마">
-                        </div>
-                        <div class="class-info">
-                            <p class="class-cate">캘리그라피</p>
-                            <h3>캘리 우드버닝 도마</h3>
-                            <p class="class-meta">2시간</p>
-                            <button type="button" class="link class-link">자세히 보기 →</button>
+                    <li data-aos="fade-up" data-aos-delay="300">
+                        <div class="class-card">
+                            <div class="class-img thumb">
+                                <img class="thumb-photo" src="assets/classes/car.jpeg" alt="가죽 차키 케이스">
+                            </div>
+                            <div class="class-info">
+                                <p class="class-cate">가죽</p>
+                                <h3>가죽 차키 케이스</h3>
+                                <p class="class-meta">2시간</p>
+                                <button type="button" class="link class-link">자세히 보기 →</button>
+                            </div>
                         </div>
                     </li>
-                    <li class="class-card">
-                        <div class="class-img thumb">
-                            <img class="thumb-photo" src="assets/classes/post.jpeg" alt="캘리 엽서 &amp; 액자">
+                    <li data-aos="fade-up">
+                        <div class="class-card">
+                            <div class="class-img thumb">
+                                <img class="thumb-photo" src="assets/classes/pouch.jpeg" alt="가죽 박스 파우치">
+                            </div>
+                            <div class="class-info">
+                                <p class="class-cate">가죽</p>
+                                <h3>가죽 박스 파우치</h3>
+                                <p class="class-meta">3시간</p>
+                                <button type="button" class="link class-link">자세히 보기 →</button>
+                            </div>
                         </div>
-                        <div class="class-info">
-                            <p class="class-cate">캘리그라피</p>
-                            <h3>캘리 엽서 &amp; 액자</h3>
-                            <p class="class-meta">2시간</p>
-                            <button type="button" class="link class-link">자세히 보기 →</button>
+                    </li>
+                    <li data-aos="fade-up" data-aos-delay="100">
+                        <div class="class-card">
+                            <div class="class-img thumb">
+                                <img class="thumb-photo" src="assets/classes/calli.jpeg" alt="천아트 꽃 빗자루">
+                            </div>
+                            <div class="class-info">
+                                <p class="class-cate">천아트</p>
+                                <h3>천아트 꽃 빗자루</h3>
+                                <p class="class-meta">2시간</p>
+                                <button type="button" class="link class-link">자세히 보기 →</button>
+                            </div>
+                        </div>
+                    </li>
+                    <li data-aos="fade-up" data-aos-delay="200">
+                        <div class="class-card">
+                            <div class="class-img thumb">
+                                <img class="thumb-photo" src="assets/classes/doma.jpeg" alt="캘리 우드버닝 도마">
+                            </div>
+                            <div class="class-info">
+                                <p class="class-cate">캘리그라피</p>
+                                <h3>캘리 우드버닝 도마</h3>
+                                <p class="class-meta">2시간</p>
+                                <button type="button" class="link class-link">자세히 보기 →</button>
+                            </div>
+                        </div>
+                    </li>
+                    <li data-aos="fade-up" data-aos-delay="300">
+                        <div class="class-card">
+                            <div class="class-img thumb">
+                                <img class="thumb-photo" src="assets/classes/post.jpeg" alt="캘리 엽서 &amp; 액자">
+                            </div>
+                            <div class="class-info">
+                                <p class="class-cate">캘리그라피</p>
+                                <h3>캘리 엽서 &amp; 액자</h3>
+                                <p class="class-meta">2시간</p>
+                                <button type="button" class="link class-link">자세히 보기 →</button>
+                            </div>
                         </div>
                     </li>
                 </ul>
@@ -509,7 +526,7 @@
 
         <section id="program" class="program">
             <div class="inner">
-                <div class="sec-head">
+                <div class="sec-head" data-aos="fade-up">
                     <p class="sec-label">PROGRAM</p>
                     <div class="program-head">
                         <h2 class="sec-title">모집 중인 프로그램</h2>
@@ -518,50 +535,54 @@
                 </div>
 
                 <ul class="program-list">
-                    <li class="ticket">
-                        <div class="ticket-poster">
-                            <img src="assets/poster/leather-2027-1.jpg" alt="학교 밖 늘봄 가죽공예 포스터">
-                        </div>
-                        <div class="ticket-body">
-                            <div class="ticket-top">
-                                <span>모집중</span>
-                                <span>D-78</span>
+                    <li data-aos="fade-up">
+                        <div class="ticket">
+                            <div class="ticket-poster">
+                                <img src="assets/poster/leather-2027-1.jpg" alt="학교 밖 늘봄 가죽공예 포스터">
                             </div>
-                            <h3>2027 학교 밖 늘봄 가죽공예 1타임</h3>
-                            <dl class="ticket-info">
-                                <dt>장소</dt>
-                                <dd>전북 전주시 완산구 중화산동2가 622, 2층</dd>
-                                <dt>시간</dt>
-                                <dd>매주 토 10:00~12:00</dd>
-                                <dt>모집</dt>
-                                <dd>초등 3~6학년, 중등 1~3학년 5명</dd>
-                                <dt>마감</dt>
-                                <dd>2월 28일</dd>
-                            </dl>
-                            <button type="button" class="link ticket-more">자세히 보기 →</button>
+                            <div class="ticket-body">
+                                <div class="ticket-top">
+                                    <span>모집중</span>
+                                    <span>D-78</span>
+                                </div>
+                                <h3>2027 학교 밖 늘봄 가죽공예 1타임</h3>
+                                <dl class="ticket-info">
+                                    <dt>장소</dt>
+                                    <dd>전북 전주시 완산구 중화산동2가 622, 2층</dd>
+                                    <dt>시간</dt>
+                                    <dd>매주 토 10:00~12:00</dd>
+                                    <dt>모집</dt>
+                                    <dd>초등 3~6학년, 중등 1~3학년 5명</dd>
+                                    <dt>마감</dt>
+                                    <dd>2월 28일</dd>
+                                </dl>
+                                <button type="button" class="link ticket-more">자세히 보기 →</button>
+                            </div>
                         </div>
                     </li>
-                    <li class="ticket">
-                        <div class="ticket-poster">
-                            <img src="assets/poster/leather-2027-1.jpg" alt="학교 밖 늘봄 가죽공예 포스터">
-                        </div>
-                        <div class="ticket-body">
-                            <div class="ticket-top">
-                                <span>모집중</span>
-                                <span>D-78</span>
+                    <li data-aos="fade-up" data-aos-delay="150">
+                        <div class="ticket">
+                            <div class="ticket-poster">
+                                <img src="assets/poster/leather-2027-1.jpg" alt="학교 밖 늘봄 가죽공예 포스터">
                             </div>
-                            <h3>2027 학교 밖 늘봄 가죽공예 2타임</h3>
-                            <dl class="ticket-info">
-                                <dt>장소</dt>
-                                <dd>전북 전주시 완산구 중화산동2가 622, 2층</dd>
-                                <dt>시간</dt>
-                                <dd>매주 토 12:00~14:00</dd>
-                                <dt>모집</dt>
-                                <dd>초등 3~6학년, 중등 1~3학년 5명</dd>
-                                <dt>마감</dt>
-                                <dd>2월 28일</dd>
-                            </dl>
-                            <button type="button" class="link ticket-more">자세히 보기 →</button>
+                            <div class="ticket-body">
+                                <div class="ticket-top">
+                                    <span>모집중</span>
+                                    <span>D-78</span>
+                                </div>
+                                <h3>2027 학교 밖 늘봄 가죽공예 2타임</h3>
+                                <dl class="ticket-info">
+                                    <dt>장소</dt>
+                                    <dd>전북 전주시 완산구 중화산동2가 622, 2층</dd>
+                                    <dt>시간</dt>
+                                    <dd>매주 토 12:00~14:00</dd>
+                                    <dt>모집</dt>
+                                    <dd>초등 3~6학년, 중등 1~3학년 5명</dd>
+                                    <dt>마감</dt>
+                                    <dd>2월 28일</dd>
+                                </dl>
+                                <button type="button" class="link ticket-more">자세히 보기 →</button>
+                            </div>
                         </div>
                     </li>
                 </ul>
@@ -570,38 +591,38 @@
 
         <section id="scene" class="scene">
             <div class="inner">
-                <div class="sec-head center">
+                <div class="sec-head center" data-aos="fade-up">
                     <p class="sec-label">IN CLASS</p>
                     <h2 class="sec-title">수업 현장</h2>
                 </div>
             </div>
 
             <ul class="scene-list">
-                <li>
+                <li data-aos="fade-up">
                     <img class="thumb-photo" src="assets/scenes/class01.jpeg" alt="가죽 가방 만들기">
                     <div class="scene-txt">
                         <strong>가죽 가방 만들기</strong>
                     </div>
                 </li>
-                <li>
+                <li data-aos="fade-up" data-aos-delay="100">
                     <img class="thumb-photo" src="assets/scenes/class02.jpeg" alt="학교 밖 늘봄 마을학교 가죽공예">
                     <div class="scene-txt">
                         <strong>학교 밖 늘봄 마을학교 가죽공예</strong>
                     </div>
                 </li>
-                <li>
+                <li data-aos="fade-up" data-aos-delay="200">
                     <img class="thumb-photo" src="assets/scenes/class04.jpeg" alt="캘리그라피 시화 작품">
                     <div class="scene-txt">
                         <strong>캘리그라피 시화 작품</strong>
                     </div>
                 </li>
-                <li>
+                <li data-aos="fade-up" data-aos-delay="300">
                     <img class="thumb-photo" src="assets/scenes/class05.jpeg" alt="가죽 지퍼 파우치 만들기">
                     <div class="scene-txt">
                         <strong>가죽 지퍼 파우치 만들기</strong>
                     </div>
                 </li>
-                <li>
+                <li data-aos="fade-up" data-aos-delay="400">
                     <img class="thumb-photo" src="assets/scenes/class03.jpeg" alt="수채화반 첫 작품전 「美에 물들다」">
                     <div class="scene-txt">
                         <strong>수채화반 첫 작품전 「美에 물들다」</strong>
@@ -613,13 +634,13 @@
 
         <section id="history" class="history">
             <div class="inner">
-                <div class="sec-head center">
+                <div class="sec-head center" data-aos="fade-up">
                     <p class="sec-label">HISTORY</p>
                     <h2 class="sec-title">함께한 활동</h2>
                 </div>
 
                 <div class="history-wrap">
-                    <ol class="history-list">
+                    <ol class="history-list" data-aos="fade-up">
                         <li>
                             <strong>2026</strong>
                             <ul>
@@ -775,7 +796,7 @@
                         </li>
                     </ol>
 
-                    <div class="profile">
+                    <div class="profile" data-aos="fade-up" data-aos-delay="150">
                         <img src="assets/profile.jpeg" alt="전시장에서 웃고 있는 공방지기 박민정">
                         <p class="profile-name">박민정</p>
                         <p class="profile-job">맹그노니 공방 대표</p>
@@ -834,6 +855,7 @@
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
     <script src="js/common.js"></script>
     <script src="js/main.js"></script>
 </body>
