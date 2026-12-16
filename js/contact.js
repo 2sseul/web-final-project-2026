@@ -151,6 +151,20 @@ function checkEmail(input) {
     }
 }
 
+// 연락처 형식 확인: 0으로 시작하는 숫자 9~11자리, 하이픈(-)은 있어도 되고 없어도 됨
+// 예) 010-1234-5678, 01012345678, 063-123-4567
+// 형식 검사는 수업 안내대로 검색해서 찾은 정규표현식(/.../)과 test()를 사용
+function checkTel(input) {
+    const telRule = /^0[0-9]{1,2}-?[0-9]{3,4}-?[0-9]{4}$/;
+
+    if (telRule.test(input.value) === false) {
+        input.classList.add('error');
+        isValid = false;
+    } else {
+        input.classList.remove('error');
+    }
+}
+
 // 개인정보 동의 체크 확인
 function checkAgree(checkbox, label) {
     if (checkbox.checked) {
@@ -188,7 +202,7 @@ applySubmit.addEventListener('click', function () {
     checkEmpty(document.querySelector('#apply-grade'));
     checkEmpty(document.querySelector('#apply-school'));
     checkEmpty(document.querySelector('#apply-address'));
-    checkEmpty(document.querySelector('#apply-tel'));
+    checkTel(document.querySelector('#apply-tel'));
     checkEmail(document.querySelector('#apply-email'));
     checkAgree(document.querySelector('#apply-agree'), document.querySelector('#apply-agree-label'));
 
@@ -206,7 +220,7 @@ groupSubmit.addEventListener('click', function () {
 
     checkEmpty(document.querySelector('#group-org'));
     checkEmpty(document.querySelector('#group-name'));
-    checkEmpty(document.querySelector('#group-tel'));
+    checkTel(document.querySelector('#group-tel'));
     checkEmail(document.querySelector('#group-email'));
     checkEmpty(document.querySelector('#group-people'));
     checkEmpty(dateInput);
