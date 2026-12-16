@@ -165,7 +165,7 @@ function checkAgree(checkbox, label) {
 // ===== 성공 모달 =====
 const modal = document.querySelector('.modal');
 const modalTitle = document.querySelector('.modal-title');
-const modalClose = document.querySelector('.modal-close');
+const modalClose = document.querySelector('.modal-ok');
 
 function openModal(title) {
     modalTitle.textContent = title;
