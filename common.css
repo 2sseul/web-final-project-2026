@@ -444,11 +444,6 @@ body.dark .logo img {
 }
 
 @media (min-width: 1024px) {
-    /* PC 화면에서 전체 크기를 90%로 줄임 */
-    html {
-        zoom: 0.9;
-    }
-
     .header {
         height: 76px;
         margin-bottom: -76px;
