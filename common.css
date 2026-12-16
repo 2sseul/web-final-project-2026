@@ -25,7 +25,7 @@ button {
     cursor: pointer;
 }
 
-/* 색상 변수: 다크모드에서는 body.dark 값으로 바뀜 */
+/* 다크모드 색상 */
 :root {
     --bg: #fff;
     --surface: #FFFDF8;
@@ -164,7 +164,6 @@ body {
     height: 26px;
 }
 
-/* 다크모드에서는 검은 로고를 밝게 */
 body.dark .logo img {
     filter: brightness(0) invert(.92);
 }
@@ -244,7 +243,7 @@ body.dark .logo img {
     justify-content: center;
 }
 
-/* 햄버거 버튼 (모바일, 태블릿에서만 보임) */
+/* 햄버거 메뉴 */
 .btn-menu {
     display: flex;
     flex-direction: column;
@@ -262,7 +261,6 @@ body.dark .logo img {
     background: var(--text);
 }
 
-/* 모바일 메뉴: 평소엔 숨기고 .open이 붙으면 보이기 */
 .m-nav {
     position: fixed;
     top: 0;
@@ -286,7 +284,6 @@ body.dark .logo img {
     background: rgba(23, 19, 15, .45);
 }
 
-/* 오른쪽에서 밀려 들어오는 패널 */
 .m-nav-panel {
     position: absolute;
     top: 0;
@@ -353,8 +350,7 @@ body.dark .logo img {
     font-size: 12px;
 }
 
-/* ===== 모달 (두 페이지 공통) ===== */
-/* 평소에는 숨기고, JS가 .open을 붙이면 화면 위에 뜸 */
+/* 모달 */
 .modal {
     position: fixed;
     top: 0;
@@ -392,7 +388,6 @@ body.dark .logo img {
     line-height: 1.4;
 }
 
-/* 닫기(×) 버튼: 내용을 스크롤해도 오른쪽 위에 붙어 있음 */
 .modal-close {
     position: sticky;
     top: 0;

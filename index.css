@@ -397,12 +397,11 @@ section {
     gap: 12px;
 }
 
-/* 분야 탭에서 고른 분야가 아닌 카드는 숨김 */
+/* 분야 탭 필터 */
 .class-list li.hide {
     display: none;
 }
 
-/* 고른 분야에 클래스가 하나도 없을 때 보이는 안내 */
 .class-empty {
     display: none;
     padding: 48px 0;
@@ -412,6 +411,10 @@ section {
 
 .class-empty.show {
     display: block;
+}
+
+.card-aos {
+    height: 100%;
 }
 
 .class-card {
@@ -425,7 +428,6 @@ section {
     transition: top .3s, box-shadow .3s;
 }
 
-/* 마우스를 올리면 카드가 살짝 떠오름 */
 .class-card:hover {
     top: -6px;
     box-shadow: 0 12px 24px rgba(42, 33, 27, .12);
@@ -677,12 +679,11 @@ section {
     line-height: inherit;
 }
 
-/* ===== 모달 안 내용 (모달 기본 모양은 common.css) ===== */
+/* 모달 내용 */
 .modal-box.modal-sm {
     max-width: 560px;
 }
 
-/* 전체 작품 */
 .works-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -710,7 +711,6 @@ section {
     font-size: 12px;
 }
 
-/* 클래스 · 프로그램 자세히 보기 */
 .detail-img {
     display: flex;
     flex-direction: column;
@@ -777,7 +777,6 @@ section {
     margin-top: 24px;
 }
 
-/* 지난 프로그램 */
 .past-list {
     margin-top: 12px;
 }
@@ -873,7 +872,6 @@ section {
 }
 
 @media (min-width: 1024px) {
-    /* 모달: 사진 왼쪽, 글 오른쪽 */
     .detail {
         display: flex;
         align-items: flex-start;

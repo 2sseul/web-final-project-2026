@@ -76,7 +76,6 @@ main {
     line-height: 1.5;
 }
 
-/* 날짜를 고르기 전에는 시간표 숨기기 */
 .timetable {
     display: none;
     flex-direction: column;
@@ -103,13 +102,11 @@ main {
     background: var(--line);
 }
 
-/* 내가 고른 시간 */
 .slot.mine {
     background: var(--text);
     color: var(--on-text);
 }
 
-/* 범례 동그라미 */
 .dot {
     display: inline-block;
     width: 10px;
@@ -130,7 +127,6 @@ main {
     background: var(--line);
 }
 
-/* 달력 일정 */
 .fc .fc-daygrid-event {
     margin: 0 4px 3px;
     padding: 2px 6px;
@@ -168,7 +164,6 @@ main {
     opacity: .35;
 }
 
-/* 달력에서 고른 날짜 */
 .fc .fc-daygrid-day.day-selected {
     background: var(--bg-sub);
     box-shadow: inset 0 0 0 2px var(--text);
@@ -185,7 +180,7 @@ main {
     background: var(--surface);
 }
 
-/* FullCalendar 기본 모양 수정 */
+/* FullCalendar */
 .fc {
     font-size: 13px;
 }
@@ -250,7 +245,6 @@ main {
     color: var(--point);
 }
 
-/* 요일 줄 흰 배경, 빈 날짜 칸 회색 배경 없애기 */
 .fc .fc-scrollgrid-section-sticky > *,
 .fc .fc-day-disabled {
     background: transparent;
@@ -268,7 +262,6 @@ main {
     min-height: 56px;
 }
 
-/* 오늘: 노란 칸 대신 숫자에 동그라미 */
 .fc .fc-daygrid-day.fc-day-today {
     background: transparent;
 }
@@ -391,7 +384,7 @@ main {
     accent-color: var(--text);
 }
 
-/* 폼 에러: JS가 입력칸에 .error를 붙이면 테두리가 빨개지고 바로 아래 메시지가 보임 */
+/* 폼 에러 */
 .field .error-msg {
     display: none;
     margin-top: 6px;
@@ -412,7 +405,7 @@ main {
     display: block;
 }
 
-/* 성공 모달 (모달 기본 모양은 common.css) */
+/* 성공 모달 */
 .modal-box.modal-alert {
     max-width: 420px;
     padding: 40px 28px 28px;
@@ -450,7 +443,6 @@ main {
         padding: 24px;
     }
 
-    /* 달력 높이에 맞춰 시간표를 꽉 채우기 */
     .day-panel {
         display: flex;
         flex-direction: column;

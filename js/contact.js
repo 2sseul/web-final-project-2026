@@ -1,4 +1,4 @@
-// ===== 탭 전환 =====
+// 탭 전환
 const applyBtn = document.querySelector('.tab-apply');
 const groupBtn = document.querySelector('.tab-group');
 const applyPanel = document.querySelector('#apply');
@@ -17,12 +17,10 @@ groupBtn.addEventListener('click', function () {
     groupPanel.classList.add('active');
     applyPanel.classList.remove('active');
 
-    // 숨겨져 있던 달력은 크기를 다시 계산해야 제대로 보임
     calendar.updateSize();
 });
 
-
-// ===== 날짜 선택 (FullCalendar 라이브러리) =====
+// 달력 (FullCalendar)
 const dayTitle = document.querySelector('.day-title');
 const dayHelp = document.querySelector('.day-help');
 const dateInput = document.querySelector('#group-date');
@@ -42,7 +40,6 @@ const calendar = new FullCalendar.Calendar(document.querySelector('#calendar'), 
         minute: '2-digit',
         hour12: false,
     },
-    // 공방 일정 (ev-program: 정규 수업, ev-booked: 예약됨)
     events: [
         { title: '캘리 (복지관)', start: '2026-12-01T10:00', end: '2026-12-01T12:00', classNames: ['ev-program'] },
         { title: '늘봄 라탄', start: '2026-12-02T16:00', end: '2026-12-02T18:00', classNames: ['ev-program'] },
@@ -62,7 +59,6 @@ const calendar = new FullCalendar.Calendar(document.querySelector('#calendar'), 
         { title: '예약됨', start: '2027-01-08T13:00', end: '2027-01-08T15:00', classNames: ['ev-booked'] },
         { title: '캘리 (복지관)', start: '2027-01-12T10:00', end: '2027-01-12T12:00', classNames: ['ev-program'] },
     ],
-    // 날짜 칸을 눌렀을 때
     dateClick: function (info) {
         selectDate(info);
     },
@@ -71,12 +67,10 @@ const calendar = new FullCalendar.Calendar(document.querySelector('#calendar'), 
 calendar.render();
 
 function selectDate(info) {
-    // 지난 날짜는 고를 수 없음
     if (info.dayEl.classList.contains('fc-day-past')) {
         return;
     }
 
-    // 전에 고른 칸 표시 지우고, 누른 칸 표시
     const days = document.querySelectorAll('.fc-daygrid-day');
     days.forEach(function (day) {
         day.classList.remove('day-selected');
@@ -87,7 +81,6 @@ function selectDate(info) {
     dayHelp.textContent = '희망하는 시간을 눌러주세요. 여러 시간을 고를 수 있고, 다시 누르면 취소됩니다.';
     dateInput.value = info.dateStr;
 
-    // 날짜가 바뀌면 고른 시간 초기화
     slots.forEach(function (slot) {
         slot.classList.remove('mine');
     });
@@ -95,8 +88,7 @@ function selectDate(info) {
     timetable.classList.add('open');
 }
 
-
-// ===== 시간 선택 =====
+// 시간 선택
 const timetable = document.querySelector('.timetable');
 const slots = document.querySelectorAll('.slot');
 const timeInput = document.querySelector('#group-time');
@@ -108,7 +100,6 @@ slots.forEach(function (slot) {
     });
 });
 
-// 고른 시간들을 '희망 시간' 칸에 적기
 function updateTime() {
     let text = '';
 
@@ -124,11 +115,9 @@ function updateTime() {
     timeInput.value = text;
 }
 
-
-// ===== 폼 에러 확인 =====
+// 폼 에러 확인
 let isValid = true;
 
-// 비어 있으면 .error 붙이기, 채워져 있으면 떼기
 function checkEmpty(input) {
     if (input.value === '') {
         input.classList.add('error');
@@ -138,7 +127,7 @@ function checkEmpty(input) {
     }
 }
 
-// 이메일 형식 확인: @와 . 이 모두 들어 있어야 통과
+// 이메일 형식 확인
 function checkEmail(input) {
     if (input.value.includes('@') === false) {
         input.classList.add('error');
@@ -151,9 +140,7 @@ function checkEmail(input) {
     }
 }
 
-// 연락처 형식 확인: 0으로 시작하는 숫자 9~11자리, 하이픈(-)은 있어도 되고 없어도 됨
-// 예) 010-1234-5678, 01012345678, 063-123-4567
-// 형식 검사는 수업 안내대로 검색해서 찾은 정규표현식(/.../)과 test()를 사용
+// 연락처 형식 확인 (예: 010-1234-5678)
 function checkTel(input) {
     const telRule = /^0[0-9]{1,2}-?[0-9]{3,4}-?[0-9]{4}$/;
 
@@ -165,7 +152,6 @@ function checkTel(input) {
     }
 }
 
-// 개인정보 동의 체크 확인
 function checkAgree(checkbox, label) {
     if (checkbox.checked) {
         label.classList.remove('error');
@@ -175,8 +161,7 @@ function checkAgree(checkbox, label) {
     }
 }
 
-
-// ===== 성공 모달 =====
+// 성공 모달
 const modal = document.querySelector('.modal');
 const modalTitle = document.querySelector('.modal-title');
 const modalClose = document.querySelector('.modal-ok');
@@ -190,8 +175,7 @@ modalClose.addEventListener('click', function () {
     modal.classList.remove('open');
 });
 
-
-// ===== 프로그램 수강 신청 =====
+// 프로그램 수강 신청
 const applySubmit = document.querySelector('#apply-submit');
 
 applySubmit.addEventListener('click', function () {
@@ -211,8 +195,7 @@ applySubmit.addEventListener('click', function () {
     }
 });
 
-
-// ===== 단체·출강 문의 =====
+// 단체·출강 문의
 const groupSubmit = document.querySelector('#group-submit');
 
 groupSubmit.addEventListener('click', function () {
