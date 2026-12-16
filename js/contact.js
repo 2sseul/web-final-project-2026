@@ -84,7 +84,7 @@ function selectDate(info) {
     info.dayEl.classList.add('day-selected');
 
     dayTitle.textContent = info.dateStr;
-    dayHelp.textContent = '희망하는 시간을 눌러주세요. 여러 시간을 고를 수 있고, 다시 누르면 취소돼요.';
+    dayHelp.textContent = '희망하는 시간을 눌러주세요. 여러 시간을 고를 수 있고, 다시 누르면 취소됩니다.';
     dateInput.value = info.dateStr;
 
     // 날짜가 바뀌면 고른 시간 초기화
@@ -207,7 +207,7 @@ applySubmit.addEventListener('click', function () {
     checkAgree(document.querySelector('#apply-agree'), document.querySelector('#apply-agree-label'));
 
     if (isValid) {
-        openModal('수강 신청이 접수되었어요');
+        openModal('수강 신청이 접수되었습니다');
     }
 });
 
@@ -228,6 +228,6 @@ groupSubmit.addEventListener('click', function () {
     checkAgree(document.querySelector('#group-agree'), document.querySelector('#group-agree-label'));
 
     if (isValid) {
-        openModal('단체·출강 문의가 접수되었어요');
+        openModal('단체·출강 문의가 접수되었습니다');
     }
 });
