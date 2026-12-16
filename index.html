@@ -393,8 +393,61 @@
                 </div>
             </div>
 
-            <div class="sec-more">
-                <button type="button" class="btn btn-line">전체 작품 보기</button>
+            <div class="sec-more modal-wrap">
+                <button type="button" class="btn btn-line modal-open">전체 작품 보기</button>
+                <div class="modal" role="dialog" aria-modal="true" aria-label="전체 작품">
+                    <div class="modal-box">
+                        <button type="button" class="modal-close" aria-label="닫기">&times;</button>
+                        <h3 class="modal-title">전체 작품</h3>
+                        <ul class="works-grid">
+                            <li>
+                                <img src="assets/works/girl.jpeg" alt="잎 속의 소녀">
+                                <strong>잎 속의 소녀</strong>
+                                <span>가죽 (조각, 채색) · 2024</span>
+                            </li>
+                            <li>
+                                <img src="assets/works/woman.jpeg" alt="장구 치는 여인 가죽 가방">
+                                <strong>장구 치는 여인 가죽 가방</strong>
+                                <span>가죽 (채색) · 2021</span>
+                            </li>
+                            <li>
+                                <img src="assets/works/cat.jpeg" alt="고양이 카빙 가죽 가방">
+                                <strong>고양이 카빙 가죽 가방</strong>
+                                <span>가죽 (카빙, 채색) · 2022</span>
+                            </li>
+                            <li>
+                                <img src="assets/works/horse.jpeg" alt="바람 속의 말">
+                                <strong>바람 속의 말</strong>
+                                <span>가죽 (조각, 채색) · 2023</span>
+                            </li>
+                            <li>
+                                <img src="assets/works/flower02.jpeg" alt="코스모스">
+                                <strong>코스모스</strong>
+                                <span>면, 천아트 물감 · 2022</span>
+                            </li>
+                            <li>
+                                <img src="assets/works/grape_thumb.jpeg" alt="포도 넝쿨 가리개">
+                                <strong>포도 넝쿨 가리개</strong>
+                                <span>광목, 천아트 물감 · 2021</span>
+                            </li>
+                            <li>
+                                <img src="assets/works/latan.jpeg" alt="라탄 바구니 모음">
+                                <strong>라탄 바구니 모음</strong>
+                                <span>라탄, 원목 · 2025</span>
+                            </li>
+                            <li>
+                                <img src="assets/works/flower.jpeg" alt="목련">
+                                <strong>목련</strong>
+                                <span>수채 물감 · 2018</span>
+                            </li>
+                            <li>
+                                <img src="assets/works/winter.jpeg" alt="눈 내린 마을">
+                                <strong>눈 내린 마을</strong>
+                                <span>수채 물감 · 2018</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -416,8 +469,8 @@
                 </div>
 
                 <ul class="class-list">
-                    <li data-aos="fade-up">
-                        <div class="class-card">
+                    <li class="modal-wrap">
+                        <div class="class-card" data-aos="fade-up">
                             <div class="class-img thumb">
                                 <img class="thumb-photo" src="assets/classes/cardwallet.jpeg" alt="가죽 카드지갑">
                             </div>
@@ -425,12 +478,37 @@
                                 <p class="class-cate">가죽</p>
                                 <h3>가죽 카드지갑</h3>
                                 <p class="class-meta">2시간</p>
-                                <button type="button" class="link class-link">자세히 보기 →</button>
+                                <button type="button" class="link class-link modal-open">자세히 보기 →</button>
+                            </div>
+                        </div>
+                        <div class="modal" role="dialog" aria-modal="true" aria-label="가죽 카드지갑 클래스 안내">
+                            <div class="modal-box">
+                                <button type="button" class="modal-close" aria-label="닫기">&times;</button>
+                                <div class="detail">
+                                    <div class="detail-img">
+                                        <img src="assets/classes/cardwallet.jpeg" alt="가죽 카드지갑 완성 작품">
+                                        <img src="assets/classes/cardwallet01.jpeg" alt="가죽 카드지갑 완성 작품">
+                                    </div>
+                                    <div class="detail-txt">
+                                        <p class="detail-cate">가죽</p>
+                                        <h3 class="modal-title">가죽 카드지갑</h3>
+                                        <p class="detail-desc">가죽을 자르고 구멍을 뚫어 한 땀씩 손바느질로 완성하는 카드지갑이에요. 처음 가죽을 다뤄보는 분들께 추천해요.</p>
+                                        <dl class="detail-info">
+                                            <dt>소요 시간</dt>
+                                            <dd>2시간</dd>
+                                            <dt>인원</dt>
+                                            <dd>5명 이상 단체 (원데이 클래스)</dd>
+                                            <dt>비용</dt>
+                                            <dd>인원과 재료에 따라 달라서 문의 후 안내해 드려요</dd>
+                                        </dl>
+                                        <a href="contact.html" class="btn btn-main">이 클래스로 문의하기 →</a>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </li>
-                    <li data-aos="fade-up" data-aos-delay="100">
-                        <div class="class-card">
+                    <li class="modal-wrap">
+                        <div class="class-card" data-aos="fade-up" data-aos-delay="100">
                             <div class="class-img thumb">
                                 <img class="thumb-photo" src="assets/classes/leather_diary.jpeg" alt="가죽 다이어리 케이스">
                             </div>
@@ -438,12 +516,36 @@
                                 <p class="class-cate">가죽</p>
                                 <h3>가죽 다이어리 케이스</h3>
                                 <p class="class-meta">3시간</p>
-                                <button type="button" class="link class-link">자세히 보기 →</button>
+                                <button type="button" class="link class-link modal-open">자세히 보기 →</button>
+                            </div>
+                        </div>
+                        <div class="modal" role="dialog" aria-modal="true" aria-label="가죽 다이어리 케이스 클래스 안내">
+                            <div class="modal-box">
+                                <button type="button" class="modal-close" aria-label="닫기">&times;</button>
+                                <div class="detail">
+                                    <div class="detail-img">
+                                        <img src="assets/classes/leather_diary.jpeg" alt="가죽 다이어리 케이스 완성 작품">
+                                    </div>
+                                    <div class="detail-txt">
+                                        <p class="detail-cate">가죽</p>
+                                        <h3 class="modal-title">가죽 다이어리 케이스</h3>
+                                        <p class="detail-desc">다이어리를 감싸는 가죽 케이스예요. 재단부터 손바느질, 스트랩 잠금까지 직접 만들어요. 쓸수록 색이 깊어져요.</p>
+                                        <dl class="detail-info">
+                                            <dt>소요 시간</dt>
+                                            <dd>3시간</dd>
+                                            <dt>인원</dt>
+                                            <dd>5명 이상 단체 (원데이 클래스)</dd>
+                                            <dt>비용</dt>
+                                            <dd>인원과 재료에 따라 달라서 문의 후 안내해 드려요</dd>
+                                        </dl>
+                                        <a href="contact.html" class="btn btn-main">이 클래스로 문의하기 →</a>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </li>
-                    <li data-aos="fade-up" data-aos-delay="200">
-                        <div class="class-card">
+                    <li class="modal-wrap">
+                        <div class="class-card" data-aos="fade-up" data-aos-delay="200">
                             <div class="class-img thumb">
                                 <img class="thumb-photo" src="assets/classes/minibag.jpeg" alt="가죽 미니 크로스백">
                             </div>
@@ -451,12 +553,36 @@
                                 <p class="class-cate">가죽</p>
                                 <h3>가죽 미니 크로스백</h3>
                                 <p class="class-meta">3시간</p>
-                                <button type="button" class="link class-link">자세히 보기 →</button>
+                                <button type="button" class="link class-link modal-open">자세히 보기 →</button>
+                            </div>
+                        </div>
+                        <div class="modal" role="dialog" aria-modal="true" aria-label="가죽 미니 크로스백 클래스 안내">
+                            <div class="modal-box">
+                                <button type="button" class="modal-close" aria-label="닫기">&times;</button>
+                                <div class="detail">
+                                    <div class="detail-img">
+                                        <img src="assets/classes/minibag.jpeg" alt="가죽 미니 크로스백 완성 작품">
+                                    </div>
+                                    <div class="detail-txt">
+                                        <p class="detail-cate">가죽</p>
+                                        <h3 class="modal-title">가죽 미니 크로스백</h3>
+                                        <p class="detail-desc">휴대폰이 쏙 들어가는 작은 가죽 크로스백이에요. 몸판을 바느질하고 금속 잠금장식과 어깨끈을 달아 완성해요.</p>
+                                        <dl class="detail-info">
+                                            <dt>소요 시간</dt>
+                                            <dd>3시간</dd>
+                                            <dt>인원</dt>
+                                            <dd>5명 이상 단체 (원데이 클래스)</dd>
+                                            <dt>비용</dt>
+                                            <dd>인원과 재료에 따라 달라서 문의 후 안내해 드려요</dd>
+                                        </dl>
+                                        <a href="contact.html" class="btn btn-main">이 클래스로 문의하기 →</a>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </li>
-                    <li data-aos="fade-up" data-aos-delay="300">
-                        <div class="class-card">
+                    <li class="modal-wrap">
+                        <div class="class-card" data-aos="fade-up" data-aos-delay="300">
                             <div class="class-img thumb">
                                 <img class="thumb-photo" src="assets/classes/car.jpeg" alt="가죽 차키 케이스">
                             </div>
@@ -464,12 +590,36 @@
                                 <p class="class-cate">가죽</p>
                                 <h3>가죽 차키 케이스</h3>
                                 <p class="class-meta">2시간</p>
-                                <button type="button" class="link class-link">자세히 보기 →</button>
+                                <button type="button" class="link class-link modal-open">자세히 보기 →</button>
+                            </div>
+                        </div>
+                        <div class="modal" role="dialog" aria-modal="true" aria-label="가죽 차키 케이스 클래스 안내">
+                            <div class="modal-box">
+                                <button type="button" class="modal-close" aria-label="닫기">&times;</button>
+                                <div class="detail">
+                                    <div class="detail-img">
+                                        <img src="assets/classes/car.jpeg" alt="가죽 차키 케이스 완성 작품">
+                                    </div>
+                                    <div class="detail-txt">
+                                        <p class="detail-cate">가죽</p>
+                                        <h3 class="modal-title">가죽 차키 케이스</h3>
+                                        <p class="detail-desc">자동차 키를 감싸는 가죽 케이스예요. 각인 무늬를 찍고 물들인 가죽을 키 모양에 맞춰 성형하고 똑딱단추를 달아 완성해요.</p>
+                                        <dl class="detail-info">
+                                            <dt>소요 시간</dt>
+                                            <dd>2시간</dd>
+                                            <dt>인원</dt>
+                                            <dd>5명 이상 단체 (원데이 클래스)</dd>
+                                            <dt>비용</dt>
+                                            <dd>인원과 재료에 따라 달라서 문의 후 안내해 드려요</dd>
+                                        </dl>
+                                        <a href="contact.html" class="btn btn-main">이 클래스로 문의하기 →</a>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </li>
-                    <li data-aos="fade-up">
-                        <div class="class-card">
+                    <li class="modal-wrap">
+                        <div class="class-card" data-aos="fade-up">
                             <div class="class-img thumb">
                                 <img class="thumb-photo" src="assets/classes/pouch.jpeg" alt="가죽 박스 파우치">
                             </div>
@@ -477,12 +627,36 @@
                                 <p class="class-cate">가죽</p>
                                 <h3>가죽 박스 파우치</h3>
                                 <p class="class-meta">3시간</p>
-                                <button type="button" class="link class-link">자세히 보기 →</button>
+                                <button type="button" class="link class-link modal-open">자세히 보기 →</button>
+                            </div>
+                        </div>
+                        <div class="modal" role="dialog" aria-modal="true" aria-label="가죽 박스 파우치 클래스 안내">
+                            <div class="modal-box">
+                                <button type="button" class="modal-close" aria-label="닫기">&times;</button>
+                                <div class="detail">
+                                    <div class="detail-img">
+                                        <img src="assets/classes/pouch.jpeg" alt="가죽 박스 파우치 완성 작품">
+                                    </div>
+                                    <div class="detail-txt">
+                                        <p class="detail-cate">가죽</p>
+                                        <h3 class="modal-title">가죽 박스 파우치</h3>
+                                        <p class="detail-desc">각이 잡힌 상자 모양 파우치예요. 가죽을 염색하고 모양을 잡아 안경이나 작은 소품을 넣기 좋게 만들어요.</p>
+                                        <dl class="detail-info">
+                                            <dt>소요 시간</dt>
+                                            <dd>3시간</dd>
+                                            <dt>인원</dt>
+                                            <dd>5명 이상 단체 (원데이 클래스)</dd>
+                                            <dt>비용</dt>
+                                            <dd>인원과 재료에 따라 달라서 문의 후 안내해 드려요</dd>
+                                        </dl>
+                                        <a href="contact.html" class="btn btn-main">이 클래스로 문의하기 →</a>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </li>
-                    <li data-aos="fade-up" data-aos-delay="100">
-                        <div class="class-card">
+                    <li class="modal-wrap">
+                        <div class="class-card" data-aos="fade-up" data-aos-delay="100">
                             <div class="class-img thumb">
                                 <img class="thumb-photo" src="assets/classes/calli.jpeg" alt="천아트 꽃 빗자루">
                             </div>
@@ -490,12 +664,36 @@
                                 <p class="class-cate">천아트</p>
                                 <h3>천아트 꽃 빗자루</h3>
                                 <p class="class-meta">2시간</p>
-                                <button type="button" class="link class-link">자세히 보기 →</button>
+                                <button type="button" class="link class-link modal-open">자세히 보기 →</button>
+                            </div>
+                        </div>
+                        <div class="modal" role="dialog" aria-modal="true" aria-label="천아트 꽃 빗자루 클래스 안내">
+                            <div class="modal-box">
+                                <button type="button" class="modal-close" aria-label="닫기">&times;</button>
+                                <div class="detail">
+                                    <div class="detail-img">
+                                        <img src="assets/classes/calli.jpeg" alt="천아트 꽃 빗자루 완성 작품">
+                                    </div>
+                                    <div class="detail-txt">
+                                        <p class="detail-cate">천아트</p>
+                                        <h3 class="modal-title">천아트 꽃 빗자루</h3>
+                                        <p class="detail-desc">작은 수수 빗자루에 씌울 천 위에 천아트 물감으로 꽃을 그리고 레이스로 꾸며요. 걸어두기만 해도 예쁜 소품이 돼요.</p>
+                                        <dl class="detail-info">
+                                            <dt>소요 시간</dt>
+                                            <dd>2시간</dd>
+                                            <dt>인원</dt>
+                                            <dd>5명 이상 단체 (원데이 클래스)</dd>
+                                            <dt>비용</dt>
+                                            <dd>인원과 재료에 따라 달라서 문의 후 안내해 드려요</dd>
+                                        </dl>
+                                        <a href="contact.html" class="btn btn-main">이 클래스로 문의하기 →</a>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </li>
-                    <li data-aos="fade-up" data-aos-delay="200">
-                        <div class="class-card">
+                    <li class="modal-wrap">
+                        <div class="class-card" data-aos="fade-up" data-aos-delay="200">
                             <div class="class-img thumb">
                                 <img class="thumb-photo" src="assets/classes/doma.jpeg" alt="캘리 우드버닝 도마">
                             </div>
@@ -503,12 +701,36 @@
                                 <p class="class-cate">캘리그라피</p>
                                 <h3>캘리 우드버닝 도마</h3>
                                 <p class="class-meta">2시간</p>
-                                <button type="button" class="link class-link">자세히 보기 →</button>
+                                <button type="button" class="link class-link modal-open">자세히 보기 →</button>
+                            </div>
+                        </div>
+                        <div class="modal" role="dialog" aria-modal="true" aria-label="캘리 우드버닝 도마 클래스 안내">
+                            <div class="modal-box">
+                                <button type="button" class="modal-close" aria-label="닫기">&times;</button>
+                                <div class="detail">
+                                    <div class="detail-img">
+                                        <img src="assets/classes/doma.jpeg" alt="캘리 우드버닝 도마 완성 작품">
+                                    </div>
+                                    <div class="detail-txt">
+                                        <p class="detail-cate">캘리그라피</p>
+                                        <h3 class="modal-title">캘리 우드버닝 도마</h3>
+                                        <p class="detail-desc">나무 도마에 캘리그라피 문구와 잎 넝쿨을 그리고, 인두로 태워 새겨요. 걸어두면 소품, 쓰면 도마가 돼요.</p>
+                                        <dl class="detail-info">
+                                            <dt>소요 시간</dt>
+                                            <dd>2시간</dd>
+                                            <dt>인원</dt>
+                                            <dd>5명 이상 단체 (원데이 클래스)</dd>
+                                            <dt>비용</dt>
+                                            <dd>인원과 재료에 따라 달라서 문의 후 안내해 드려요</dd>
+                                        </dl>
+                                        <a href="contact.html" class="btn btn-main">이 클래스로 문의하기 →</a>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </li>
-                    <li data-aos="fade-up" data-aos-delay="300">
-                        <div class="class-card">
+                    <li class="modal-wrap">
+                        <div class="class-card" data-aos="fade-up" data-aos-delay="300">
                             <div class="class-img thumb">
                                 <img class="thumb-photo" src="assets/classes/post.jpeg" alt="캘리 엽서 &amp; 액자">
                             </div>
@@ -516,7 +738,31 @@
                                 <p class="class-cate">캘리그라피</p>
                                 <h3>캘리 엽서 &amp; 액자</h3>
                                 <p class="class-meta">2시간</p>
-                                <button type="button" class="link class-link">자세히 보기 →</button>
+                                <button type="button" class="link class-link modal-open">자세히 보기 →</button>
+                            </div>
+                        </div>
+                        <div class="modal" role="dialog" aria-modal="true" aria-label="캘리 엽서 & 액자 클래스 안내">
+                            <div class="modal-box">
+                                <button type="button" class="modal-close" aria-label="닫기">&times;</button>
+                                <div class="detail">
+                                    <div class="detail-img">
+                                        <img src="assets/classes/post.jpeg" alt="캘리 엽서 & 액자 완성 작품">
+                                    </div>
+                                    <div class="detail-txt">
+                                        <p class="detail-cate">캘리그라피</p>
+                                        <h3 class="modal-title">캘리 엽서 &amp; 액자</h3>
+                                        <p class="detail-desc">붓펜으로 짧은 문구를 써서 엽서와 작은 액자로 완성해요. 선물용으로 인기가 많아요.</p>
+                                        <dl class="detail-info">
+                                            <dt>소요 시간</dt>
+                                            <dd>2시간</dd>
+                                            <dt>인원</dt>
+                                            <dd>5명 이상 단체 (원데이 클래스)</dd>
+                                            <dt>비용</dt>
+                                            <dd>인원과 재료에 따라 달라서 문의 후 안내해 드려요</dd>
+                                        </dl>
+                                        <a href="contact.html" class="btn btn-main">이 클래스로 문의하기 →</a>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </li>
@@ -526,17 +772,43 @@
 
         <section id="program" class="program">
             <div class="inner">
-                <div class="sec-head" data-aos="fade-up">
-                    <p class="sec-label">PROGRAM</p>
+                <div class="sec-head">
+                    <p class="sec-label" data-aos="fade-up">PROGRAM</p>
                     <div class="program-head">
-                        <h2 class="sec-title">모집 중인 프로그램</h2>
-                        <button type="button" class="link">지난 프로그램 보기 →</button>
+                        <h2 class="sec-title" data-aos="fade-up">모집 중인 프로그램</h2>
+                        <div class="modal-wrap">
+                            <button type="button" class="link modal-open">지난 프로그램 보기 →</button>
+                            <div class="modal" role="dialog" aria-modal="true" aria-label="지난 프로그램">
+                                <div class="modal-box modal-sm">
+                                    <button type="button" class="modal-close" aria-label="닫기">&times;</button>
+                                    <h3 class="modal-title">지난 프로그램</h3>
+                                    <ul class="past-list">
+                                        <li>
+                                            <strong>캘리그라피 틈새학습</strong>
+                                            <span>전주시 평생학습관 · 성인 · 2025.04 ~ 2025.06</span>
+                                        </li>
+                                        <li>
+                                            <strong>늘봄 라탄 공예</strong>
+                                            <span>학교 밖 늘봄 마을학교 · 초등 4~6학년 · 2025.03 ~ 2025.07</span>
+                                        </li>
+                                        <li>
+                                            <strong>나만의 가죽 소품</strong>
+                                            <span>학교 밖 늘봄 마을학교 · 초등 4~6학년 · 2024.09 ~ 2024.12</span>
+                                        </li>
+                                        <li>
+                                            <strong>다문화 가족 캘리그라피</strong>
+                                            <span>가족상담지원센터 · 성인 · 2023.05 ~ 2023.07</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
                 <ul class="program-list">
-                    <li data-aos="fade-up">
-                        <div class="ticket">
+                    <li class="modal-wrap">
+                        <div class="ticket" data-aos="fade-up">
                             <div class="ticket-poster">
                                 <img src="assets/poster/leather-2027-1.jpg" alt="학교 밖 늘봄 가죽공예 포스터">
                             </div>
@@ -556,12 +828,78 @@
                                     <dt>마감</dt>
                                     <dd>2월 28일</dd>
                                 </dl>
-                                <button type="button" class="link ticket-more">자세히 보기 →</button>
+                                <button type="button" class="link ticket-more modal-open">자세히 보기 →</button>
+                            </div>
+                        </div>
+                        <div class="modal" role="dialog" aria-modal="true" aria-label="2027 학교 밖 늘봄 가죽공예 1타임 안내">
+                            <div class="modal-box">
+                                <button type="button" class="modal-close" aria-label="닫기">&times;</button>
+                                <div class="detail">
+                                    <div class="detail-img">
+                                        <img src="assets/poster/leather-2027-1.jpg" alt="2027 학교 밖 늘봄 가죽공예 모집 포스터">
+                                    </div>
+                                    <div class="detail-txt">
+                                        <p class="detail-cate">2027 학교 밖 늘봄 · 가죽</p>
+                                        <h3 class="modal-title">가죽공예 1타임</h3>
+                                        <p class="detail-desc">가죽 재단, 바느질, 염색을 배우며 카드지갑, 필통, 다이어리, 가방까지 직접 만들어요. 중간중간 쿠키, 빵 만들기도 있어요.</p>
+                                        <dl class="detail-info">
+                                            <dt>대상</dt>
+                                            <dd>초등 3~6학년, 중등 1~3학년</dd>
+                                            <dt>장소</dt>
+                                            <dd>맹그노니 공방 (전북 전주시 완산구 중화산동2가 622, 2층)</dd>
+                                            <dt>시간</dt>
+                                            <dd>매주 토 10:00~12:00</dd>
+                                            <dt>기간</dt>
+                                            <dd>상반기 2027.03.07 ~ 05.23<br>하반기 2027.07.04 ~ 10.10</dd>
+                                            <dt>모집 인원</dt>
+                                            <dd>5명 (선착순)</dd>
+                                            <dt>신청 마감</dt>
+                                            <dd>2027년 2월 28일</dd>
+                                        </dl>
+                                        <h4 class="detail-sub">주의사항</h4>
+                                        <ul class="detail-notes">
+                                            <li>상반기·하반기 중 한 번, 한 타임만 신청할 수 있어요.</li>
+                                            <li>사유와 관계없이 2회 이상 결석하면 대기 인원에게 기회가 넘어가요.</li>
+                                            <li>선착순으로 마감되고, 마감된 뒤에는 대기 인원으로 신청할 수 있어요.</li>
+                                        </ul>
+                                        <h4 class="detail-sub">상반기 커리큘럼</h4>
+                                        <ol class="curriculum">
+                                            <li>인생그래프 그리기, 가죽공예 이론 수업</li>
+                                            <li>가죽 재단법, 수지판 활용법, 자동차 키 만들기</li>
+                                            <li>통가죽 거울 만들기</li>
+                                            <li>스모어 쿠키 만들기</li>
+                                            <li>(어버이날) 통가죽 카드지갑</li>
+                                            <li>캘리그라피 텀블러 만들기</li>
+                                            <li>가죽 필통 만들기</li>
+                                            <li>프랑스 쿠키 갈레트 부르통 만들기</li>
+                                            <li>핸드폰 가방 만들기</li>
+                                            <li>핸드폰 가방 만들기 마무리</li>
+                                            <li>파우치 가방 만들기</li>
+                                            <li>피자빵 만들기, 전시회 진행</li>
+                                        </ol>
+                                        <h4 class="detail-sub">하반기 커리큘럼</h4>
+                                        <ol class="curriculum">
+                                            <li>인생그래프 그리기, 가죽공예 이론 수업</li>
+                                            <li>가죽 재단법, 수지판 활용법, 자동차 키 만들기</li>
+                                            <li>통가죽 필통 만들기</li>
+                                            <li>스모어 쿠키 만들기</li>
+                                            <li>만년형 다이어리 만들기</li>
+                                            <li>다이어리 마감하고 완성하기</li>
+                                            <li>나만의 가방 만들기 도안작업, 염색하기</li>
+                                            <li>에그타르트 만들기</li>
+                                            <li>나만의 가방 만들기</li>
+                                            <li>나만의 가방 만들기 마무리</li>
+                                            <li>가방에 필요한 소품 만들기</li>
+                                            <li>피자빵 만들기, 전시회 진행</li>
+                                        </ol>
+                                        <a href="contact.html" class="btn btn-main">신청하기 →</a>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </li>
-                    <li data-aos="fade-up" data-aos-delay="150">
-                        <div class="ticket">
+                    <li class="modal-wrap">
+                        <div class="ticket" data-aos="fade-up" data-aos-delay="150">
                             <div class="ticket-poster">
                                 <img src="assets/poster/leather-2027-1.jpg" alt="학교 밖 늘봄 가죽공예 포스터">
                             </div>
@@ -581,7 +919,73 @@
                                     <dt>마감</dt>
                                     <dd>2월 28일</dd>
                                 </dl>
-                                <button type="button" class="link ticket-more">자세히 보기 →</button>
+                                <button type="button" class="link ticket-more modal-open">자세히 보기 →</button>
+                            </div>
+                        </div>
+                        <div class="modal" role="dialog" aria-modal="true" aria-label="2027 학교 밖 늘봄 가죽공예 2타임 안내">
+                            <div class="modal-box">
+                                <button type="button" class="modal-close" aria-label="닫기">&times;</button>
+                                <div class="detail">
+                                    <div class="detail-img">
+                                        <img src="assets/poster/leather-2027-1.jpg" alt="2027 학교 밖 늘봄 가죽공예 모집 포스터">
+                                    </div>
+                                    <div class="detail-txt">
+                                        <p class="detail-cate">2027 학교 밖 늘봄 · 가죽</p>
+                                        <h3 class="modal-title">가죽공예 2타임</h3>
+                                        <p class="detail-desc">가죽 재단, 바느질, 염색을 배우며 카드지갑, 필통, 다이어리, 가방까지 직접 만들어요. 중간중간 쿠키, 빵 만들기도 있어요.</p>
+                                        <dl class="detail-info">
+                                            <dt>대상</dt>
+                                            <dd>초등 3~6학년, 중등 1~3학년</dd>
+                                            <dt>장소</dt>
+                                            <dd>맹그노니 공방 (전북 전주시 완산구 중화산동2가 622, 2층)</dd>
+                                            <dt>시간</dt>
+                                            <dd>매주 토 12:00~14:00</dd>
+                                            <dt>기간</dt>
+                                            <dd>상반기 2027.03.07 ~ 05.23<br>하반기 2027.07.04 ~ 10.10</dd>
+                                            <dt>모집 인원</dt>
+                                            <dd>5명 (선착순)</dd>
+                                            <dt>신청 마감</dt>
+                                            <dd>2027년 2월 28일</dd>
+                                        </dl>
+                                        <h4 class="detail-sub">주의사항</h4>
+                                        <ul class="detail-notes">
+                                            <li>상반기·하반기 중 한 번, 한 타임만 신청할 수 있어요.</li>
+                                            <li>사유와 관계없이 2회 이상 결석하면 대기 인원에게 기회가 넘어가요.</li>
+                                            <li>선착순으로 마감되고, 마감된 뒤에는 대기 인원으로 신청할 수 있어요.</li>
+                                        </ul>
+                                        <h4 class="detail-sub">상반기 커리큘럼</h4>
+                                        <ol class="curriculum">
+                                            <li>인생그래프 그리기, 가죽공예 이론 수업</li>
+                                            <li>가죽 재단법, 수지판 활용법, 자동차 키 만들기</li>
+                                            <li>통가죽 거울 만들기</li>
+                                            <li>스모어 쿠키 만들기</li>
+                                            <li>(어버이날) 통가죽 카드지갑</li>
+                                            <li>캘리그라피 텀블러 만들기</li>
+                                            <li>가죽 필통 만들기</li>
+                                            <li>프랑스 쿠키 갈레트 부르통 만들기</li>
+                                            <li>핸드폰 가방 만들기</li>
+                                            <li>핸드폰 가방 만들기 마무리</li>
+                                            <li>파우치 가방 만들기</li>
+                                            <li>피자빵 만들기, 전시회 진행</li>
+                                        </ol>
+                                        <h4 class="detail-sub">하반기 커리큘럼</h4>
+                                        <ol class="curriculum">
+                                            <li>인생그래프 그리기, 가죽공예 이론 수업</li>
+                                            <li>가죽 재단법, 수지판 활용법, 자동차 키 만들기</li>
+                                            <li>통가죽 필통 만들기</li>
+                                            <li>스모어 쿠키 만들기</li>
+                                            <li>만년형 다이어리 만들기</li>
+                                            <li>다이어리 마감하고 완성하기</li>
+                                            <li>나만의 가방 만들기 도안작업, 염색하기</li>
+                                            <li>에그타르트 만들기</li>
+                                            <li>나만의 가방 만들기</li>
+                                            <li>나만의 가방 만들기 마무리</li>
+                                            <li>가방에 필요한 소품 만들기</li>
+                                            <li>피자빵 만들기, 전시회 진행</li>
+                                        </ol>
+                                        <a href="contact.html" class="btn btn-main">신청하기 →</a>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </li>

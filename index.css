@@ -660,7 +660,133 @@ section {
     line-height: inherit;
 }
 
+/* ===== 모달 안 내용 (모달 기본 모양은 common.css) ===== */
+.modal-box.modal-sm {
+    max-width: 560px;
+}
+
+/* 전체 작품 */
+.works-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 12px;
+    margin-top: 20px;
+}
+
+.works-grid img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.works-grid strong {
+    display: block;
+    margin-top: 8px;
+    font-family: "Gowun Batang", "Nanum Myeongjo", serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.works-grid span {
+    color: var(--text-sub);
+    font-size: 12px;
+}
+
+/* 클래스 · 프로그램 자세히 보기 */
+.detail-img {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.detail-img img {
+    width: 100%;
+    border-radius: 4px;
+}
+
+.detail-cate {
+    margin-bottom: 4px;
+    color: var(--text-sub);
+    font-size: 13px;
+}
+
+.detail-desc {
+    margin-top: 12px;
+    color: var(--text-sub);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.detail-info {
+    display: grid;
+    grid-template-columns: 76px 1fr;
+    gap: 8px 12px;
+    margin: 20px 0 24px;
+    padding: 16px 0;
+    border-top: 1px dashed var(--line);
+    border-bottom: 1px dashed var(--line);
+    font-size: 14px;
+}
+
+.detail-info dt {
+    color: var(--text-sub);
+}
+
+.detail-sub {
+    margin: 20px 0 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.detail-notes {
+    padding: 14px 16px;
+    border-radius: 4px;
+    background: var(--bg-sub);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.curriculum {
+    padding-left: 22px;
+    list-style: decimal;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.detail-txt .btn {
+    width: 100%;
+    margin-top: 24px;
+}
+
+/* 지난 프로그램 */
+.past-list {
+    margin-top: 12px;
+}
+
+.past-list li {
+    padding: 16px 0;
+    border-bottom: 1px dashed var(--line);
+}
+
+.past-list strong {
+    display: block;
+    font-family: "Gowun Batang", "Nanum Myeongjo", serif;
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.past-list span {
+    color: var(--text-sub);
+    font-size: 13px;
+}
+
 @media (min-width: 768px) {
+    .works-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
     section {
         padding: 80px 0;
     }
@@ -730,6 +856,22 @@ section {
 }
 
 @media (min-width: 1024px) {
+    /* 모달: 사진 왼쪽, 글 오른쪽 */
+    .detail {
+        display: flex;
+        align-items: flex-start;
+        gap: 40px;
+    }
+
+    .detail-img {
+        flex: 0 0 44%;
+        margin-bottom: 0;
+    }
+
+    .detail-txt {
+        flex: 1;
+    }
+
     section {
         padding: 100px 0;
     }
