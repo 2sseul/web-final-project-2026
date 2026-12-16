@@ -9,7 +9,7 @@ new Swiper('.gallery-swiper', {
 
 // 스크롤하면 요소가 아래에서 떠오르기 (AOS 라이브러리)
 AOS.init({
-    duration: 700,
+    duration: 500,
     once: true,
 });
 
