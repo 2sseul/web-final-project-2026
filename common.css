@@ -1,0 +1,485 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* 다크모드 색상 */
+:root {
+    --bg: #fff;
+    --surface: #FFFDF8;
+    --bg-sub: #F3ECDF;
+    --line: #E3D9CA;
+    --text: #2A211B;
+    --text-sub: #75685D;
+    --placeholder: #A89A8C;
+    --on-text: #FBF7EF;
+    --main-hover: #5A3B27;
+    --point: #D2553A;
+    --program: #26473D;
+    --footer-bg: #2B211C;
+}
+
+body.dark {
+    --bg: #17130F;
+    --surface: #211B16;
+    --bg-sub: #2C241E;
+    --line: #3A3028;
+    --text: #EFE7DA;
+    --text-sub: #A89A8C;
+    --placeholder: #75685D;
+    --on-text: #17130F;
+    --main-hover: #E3C9A4;
+    --point: #E46B4F;
+    --program: #8FB8A0;
+    --footer-bg: #0E0B09;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    word-break: keep-all;
+    transition: background .3s, color .3s;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 46px;
+    padding: 0 24px;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background .2s, color .2s, border-color .2s, transform .15s;
+}
+
+.btn:active {
+    transform: scale(.97);
+}
+
+.btn-main {
+    background: var(--text);
+    color: var(--on-text);
+}
+
+.btn-main:hover {
+    background: var(--main-hover);
+}
+
+.btn-line {
+    border-color: var(--text);
+    color: var(--text);
+}
+
+.btn-line:hover {
+    background: var(--text);
+    color: var(--on-text);
+}
+
+.link {
+    border-bottom: 1px solid currentColor;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    transition: opacity .2s;
+}
+
+.link:hover {
+    opacity: .6;
+}
+
+.inner {
+    width: 100%;
+    padding: 0 20px;
+}
+
+.sec-label {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .22em;
+    line-height: 1;
+}
+
+.sec-title {
+    font-family: "Gowun Batang", "Nanum Myeongjo", serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    height: 64px;
+    margin-bottom: -64px;
+    border-bottom: 1px solid var(--line);
+    background: var(--bg);
+}
+
+.header .inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: auto;
+    height: 26px;
+}
+
+body.dark .logo img {
+    filter: brightness(0) invert(.92);
+}
+
+.gnb {
+    display: none;
+}
+
+.gnb a {
+    position: relative;
+    color: var(--text);
+    font-size: 15px;
+}
+
+.gnb a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 100%;
+    height: 1px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform .3s;
+}
+
+.gnb a:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+.util {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-theme {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-size: 13px;
+    line-height: 1;
+    transition: border-color .2s;
+}
+
+.btn-theme:hover {
+    border-color: var(--text);
+}
+
+.btn-theme .txt {
+    display: none;
+}
+
+.header .btn-contact {
+    display: none;
+    height: 36px;
+    padding: 0 18px;
+    font-size: 14px;
+}
+
+.sec-head {
+    margin-bottom: 40px;
+}
+
+.sec-head.center {
+    text-align: center;
+}
+
+.sec-head.center .sec-label {
+    justify-content: center;
+}
+
+/* 햄버거 메뉴 */
+.btn-menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    width: 36px;
+    height: 36px;
+}
+
+.btn-menu span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    margin: 0 auto;
+    background: var(--text);
+}
+
+.m-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 200;
+    width: 100%;
+    height: 100%;
+    visibility: hidden;
+}
+
+.m-nav.open {
+    visibility: visible;
+}
+
+.m-nav-dim {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(23, 19, 15, .45);
+}
+
+.m-nav-panel {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    width: 84%;
+    max-width: 340px;
+    height: 100%;
+    padding: 20px 28px 32px;
+    background: var(--bg);
+    transform: translateX(100%);
+    transition: transform .35s;
+}
+
+.m-nav.open .m-nav-panel {
+    transform: translateX(0);
+}
+
+.m-nav .btn-close {
+    margin-left: auto;
+    font-size: 30px;
+    line-height: 1;
+}
+
+.m-nav ul {
+    margin: 32px 0 auto;
+}
+
+.m-nav li a {
+    display: block;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--line);
+    color: var(--text);
+    font-family: "Gowun Batang", "Nanum Myeongjo", serif;
+    font-size: 22px;
+}
+
+.footer {
+    padding: 40px 0;
+    background: var(--footer-bg);
+    color: #CFC3B6;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer .logo {
+    display: inline-block;
+    margin-bottom: 16px;
+}
+
+.footer .logo img {
+    height: 22px;
+    filter: brightness(0) invert(1);
+}
+
+.footer-info p {
+    margin-bottom: 4px;
+}
+
+.copyright {
+    margin-top: 20px;
+    color: #8C7D70;
+    font-size: 12px;
+}
+
+/* 모달 */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 300;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    background: rgba(23, 19, 15, .55);
+}
+
+.modal.open {
+    display: flex;
+}
+
+.modal-dim {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.modal-box {
+    position: relative;
+    width: 100%;
+    max-width: 960px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 12px 24px 28px;
+    border-radius: 8px;
+    background: var(--surface);
+    color: var(--text);
+    text-align: left;
+}
+
+.modal-title {
+    font-family: "Gowun Batang", "Nanum Myeongjo", serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+.modal-close {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: block;
+    width: 40px;
+    height: 40px;
+    margin: 0 -12px 0 auto;
+    border-radius: 50%;
+    background: var(--surface);
+    font-size: 28px;
+    line-height: 1;
+}
+
+@media (min-width: 768px) {
+    .modal-box {
+        padding: 16px 40px 40px;
+    }
+
+    .modal-close {
+        margin-right: -28px;
+    }
+
+    .inner {
+        padding: 0 40px;
+    }
+
+    .sec-title {
+        font-size: 38px;
+    }
+
+    .footer .inner {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0 60px;
+    }
+
+    .copyright {
+        width: 100%;
+    }
+
+    .btn-theme {
+        width: 80px;
+    }
+
+    .btn-theme .txt {
+        display: inline;
+    }
+}
+
+@media (min-width: 1024px) {
+    .header {
+        height: 76px;
+        margin-bottom: -76px;
+    }
+
+    .logo img {
+        height: 28px;
+    }
+
+    .gnb {
+        display: block;
+        margin: 0 40px 0 auto;
+    }
+
+    .gnb ul {
+        display: flex;
+        gap: 36px;
+    }
+
+    .gnb a {
+        font-size: 16px;
+    }
+
+    .header .btn-contact {
+        display: inline-flex;
+    }
+
+    .btn-menu {
+        display: none;
+    }
+
+    .sec-title {
+        font-size: 46px;
+    }
+}
